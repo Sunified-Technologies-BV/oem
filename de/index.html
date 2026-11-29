@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunified — Compliance ist das Vertriebsinstrument</title>
+<meta name="description" content="Vier EU-Rechtsakte greifen zwischen September 2026 und 2028. Keiner lässt sich mit einem Zertifikat an der Grenze erfüllen. Jeder verlangt Daten, die am Gerät entstehen. Was das für Hersteller von Solar-, BESS- und Gateway-Technik bedeutet, die nach Europa verkaufen.">
+<link rel="canonical" href="https://oem.sunified.ai/de/">
+<meta property="og:title" content="Compliance ist das Vertriebsinstrument, nicht der Kostenposten">
+<meta property="og:description" content="NIS2, Cyber Resilience Act, EU-Batteriepass und CO2 auf Produktebene. Was jeder Rechtsakt verlangt, ab wann, und warum er Silizium im Produkt braucht.">
+<meta property="og:url" content="https://oem.sunified.ai/de/">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-wS96lrdQdvT2DBOVibEQ5.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="alternate" hreflang="en" href="https://oem.sunified.ai/">
+<link rel="alternate" hreflang="zh-Hans" href="https://oem.sunified.ai/cn/">
+<link rel="alternate" hreflang="ko" href="https://oem.sunified.ai/kr/">
+<link rel="alternate" hreflang="de" href="https://oem.sunified.ai/de/">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Sunified Design System tokens, from colors_and_type.css via the agent handover brief, section 5 */
+  /* brand core */
+  --sun-orange:#FFAA00;--sun-blue:#003E52;
+  /* secondary, energy */
+  --orange-pop:#FF8300;--red:#E74024;--yellow:#FFD100;
+  /* secondary, trust */
+  --green-pop:#D7FD00;--royal-blue:#0075C9;--mint:#19D3C5;--green:#74973E;
+  /* neutrals */
+  --soft-grey:#B3B3B3;--linen:#FCF8EA;--white:#FFFFFF;--black:#000000;
+  --ink-900:#001E28;--ink-700:#003E52;--ink-500:#4B6B77;--ink-300:#B3B3B3;
+  --ink-200:#D9DEE1;--ink-100:#ECEEF0;--ink-050:#F5F5F2;
+  /* semantic foreground */
+  --fg-1:var(--ink-900);--fg-2:var(--ink-700);--fg-3:var(--ink-500);--fg-4:var(--ink-300);
+  --fg-inverse:var(--linen);
+  /* semantic background */
+  --bg-1:var(--linen);--bg-2:var(--white);--bg-3:var(--ink-050);
+  --bg-inverse:var(--sun-blue);--bg-inverse-2:var(--ink-900);--bg-accent:var(--sun-orange);
+  /* semantic borders */
+  --border-subtle:rgba(0, 62, 82, 0.08);--border-default:rgba(0, 62, 82, 0.16);
+  --border-strong:rgba(0, 62, 82, 0.32);--border-inverse:rgba(252, 248, 234, 0.16);
+  /* semantic state */
+  --success:var(--green);--warning:var(--orange-pop);--danger:var(--red);--info:var(--royal-blue);
+  --accent:var(--sun-orange);--accent-pop:var(--green-pop);
+  /* typography */
+  --font-sans:'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-mono:'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --fw-regular:400;--fw-italic:400;--fw-semi:600;--fw-bold:700;
+  --fs-display:72px;--fs-h1:56px;--fs-h2:40px;--fs-h3:28px;--fs-h4:22px;
+  --fs-body-lg:18px;--fs-body:16px;--fs-body-sm:14px;--fs-caption:12px;--fs-eyebrow:11px;
+  --lh-tight:1.05;--lh-snug:1.2;--lh-normal:1.45;--lh-loose:1.6;
+  --tracking-tight:-0.02em;--tracking-normal:0;--tracking-wide:0.08em;--tracking-xwide:0.14em;
+  /* spacing, 4px base */
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:20px;--s-6:24px;--s-8:32px;--s-10:40px;
+  --s-12:48px;--s-16:64px;--s-20:80px;--s-24:96px;
+  /* radii */
+  --radius-xs:2px;--radius-sm:4px;--radius-md:8px;--radius-lg:14px;--radius-xl:22px;--radius-pill:999px;
+  /* elevation */
+  --shadow-xs:0 1px 2px rgba(0, 30, 40, 0.06);
+  --shadow-sm:0 2px 6px rgba(0, 30, 40, 0.08);
+  --shadow-md:0 8px 20px rgba(0, 30, 40, 0.10);
+  --shadow-lg:0 20px 40px rgba(0, 30, 40, 0.14);
+  --shadow-inset:inset 0 1px 0 rgba(255,255,255,0.6);
+  --shadow-glow:0 0 0 6px rgba(255, 170, 0, 0.22);
+  /* motion */
+  --ease-out:cubic-bezier(0.22, 0.61, 0.36, 1);--ease-inout:cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:120ms;--dur-med:200ms;--dur-slow:400ms;
+  /* dot grid, brand texture */
+  --dot-color:rgba(0, 62, 82, 0.18);--dot-color-dark:rgba(252, 248, 234, 0.14);
+  --dot-size:1.5px;--dot-gap:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg-1);color:var(--fg-2);font-family:var(--font-sans);font-weight:var(--fw-regular);
+  font-size:var(--fs-body);line-height:var(--lh-loose);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{color:var(--fg-1);font-weight:var(--fw-semi)}
+.mono{font-family:var(--font-mono)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--s-6)}
+@media (max-width:640px){.wrap{padding:0 var(--s-4)}}
+
+/* links: blue on light, linen on dark, underline appears on hover */
+a{color:var(--sun-blue);text-decoration:none;text-underline-offset:var(--s-1)}
+a:hover{text-decoration:underline;text-decoration-color:var(--sun-orange);text-decoration-thickness:var(--radius-xs)}
+header a,.hero a{color:var(--fg-inverse)}
+
+/* focus ring, from the README rule */
+:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,170,0,0.35)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* header: solid deep blue */
+header{position:sticky;top:0;z-index:20;background:var(--bg-inverse);border-bottom:1px solid var(--border-inverse)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:60px;gap:var(--s-4)}
+.wm{display:inline-flex;align-items:center;border:0;line-height:0}
+.wm img{display:block;height:18px;width:auto}
+header a.wm:hover{text-decoration:none}
+.hd .tag{font-size:var(--fs-eyebrow);letter-spacing:var(--tracking-wide);text-transform:uppercase;
+  color:rgba(252,248,234,.64)}
+
+/* hero: deep blue with the dark dot grid, no gradient */
+.hero{position:relative;overflow:hidden;padding:var(--s-16) 0 var(--s-12);background-color:var(--bg-inverse)}
+/* dark dot grid on the empty right of the hero only, so no text sits on a dot */
+.hero::after{content:"";position:absolute;top:0;right:0;bottom:0;width:32%;pointer-events:none;
+  background-image:radial-gradient(circle, var(--dot-color-dark) var(--dot-size), transparent calc(var(--dot-size) + 0.5px));
+  background-size:var(--dot-gap) var(--dot-gap)}
+@media (max-width:1200px){.hero::after{display:none}}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{font-size:var(--fs-eyebrow);letter-spacing:var(--tracking-wide);text-transform:uppercase;
+  color:var(--sun-orange);margin-bottom:var(--s-4)}
+h1{font-size:clamp(var(--fs-h2),5vw,var(--fs-h1));line-height:var(--lh-tight);letter-spacing:var(--tracking-tight);
+  font-weight:var(--fw-semi);max-width:18ch;text-wrap:balance;margin-bottom:var(--s-6);color:var(--fg-inverse)}
+h1 em{font-style:normal;color:var(--sun-orange)}
+.thesis{max-width:64ch;font-size:var(--fs-body-lg);line-height:var(--lh-loose);color:rgba(252,248,234,.82)}
+.thesis b{color:var(--fg-inverse);font-weight:var(--fw-semi)}
+
+/* hero keys: orange line icons in linen tiles */
+.keys{display:flex;flex-wrap:wrap;gap:var(--s-4) var(--s-8);align-items:center;margin-bottom:var(--s-6);
+  font-size:var(--fs-caption);letter-spacing:var(--tracking-wide)}
+.k{display:inline-flex;align-items:center;gap:var(--s-3);white-space:nowrap;font-weight:500}
+.keys .tile{width:48px;height:48px;border-radius:var(--radius-md);background:var(--sun-blue);
+  border:1px solid var(--border-inverse);display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.keys .ic{width:28px;height:28px;stroke-width:1.5;color:var(--sun-orange)}
+.keys .ic-batt{color:var(--fg-inverse)}
+
+/* lane iconography */
+.ic{width:16px;height:16px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ic-batt{color:var(--green)}
+
+/* eyebrows on light surfaces: fg-3 with a 24px by 2px orange rule */
+.klabel,.rlabel,.toc .grp{font-family:var(--font-mono);font-size:var(--fs-eyebrow);letter-spacing:var(--tracking-wide);
+  text-transform:uppercase;color:var(--fg-3);font-weight:var(--fw-regular)}
+.klabel::before,.rlabel::before,.toc .grp::before{content:"";display:inline-block;width:24px;height:2px;
+  background:var(--sun-orange);vertical-align:middle;margin-right:var(--s-2);position:relative;top:-1px}
+
+/* clock */
+.clock{padding:var(--s-12) 0 var(--s-2)}
+.klabel{margin-bottom:var(--s-6);font-size:var(--fs-body-sm)}
+.kline{border-top:2px solid var(--border-strong)}
+.stops{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr))}
+.stop{position:relative;margin-top:-2px;padding:var(--s-8) var(--s-5) var(--s-6) 0}
+.stop::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--sun-blue)}
+.stop:first-child::before{background:var(--success)}
+.stop.soon::before{top:-13px;left:-4px;width:24px;height:24px;background:var(--warning);border:3px solid var(--fg-1)}
+.stop .d{font-size:var(--fs-body);font-weight:500;letter-spacing:var(--tracking-wide);color:var(--fg-1)}
+.stop .t{font-weight:var(--fw-semi);font-size:var(--fs-body-lg);margin:var(--s-2) 0 var(--s-1);line-height:var(--lh-snug);color:var(--fg-1)}
+.stop .n{font-size:var(--fs-body);color:var(--fg-3);line-height:var(--lh-normal)}
+.stop .away{font-family:var(--font-mono);font-size:var(--fs-body-sm);color:var(--fg-3);margin-top:var(--s-2);
+  font-variant-numeric:tabular-nums}
+.stop:first-child .away{color:var(--fg-1)}
+.stop:first-child .away::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;
+  background:var(--success);margin-right:var(--s-2);vertical-align:1px}
+
+/* live countdown */
+.cdlive{float:right;font-size:var(--fs-body);color:var(--fg-2);letter-spacing:var(--tracking-normal);font-variant-numeric:tabular-nums;text-transform:none}
+.cdlive b{color:var(--fg-1);font-family:var(--font-mono);font-weight:500;font-variant-numeric:tabular-nums}
+.cdlive .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--sun-orange);
+  margin-right:var(--s-2);vertical-align:1px}
+@media (max-width:640px){.cdlive{float:none;display:block;margin-top:var(--s-2)}}
+
+/* shell */
+.shell{display:grid;grid-template-columns:222px 1fr;gap:var(--s-12);align-items:start;padding:var(--s-8) 0 var(--s-24)}
+@media (max-width:920px){.shell{grid-template-columns:1fr;gap:var(--s-6)}}
+.shell>main{min-width:0}
+.conf{position:sticky;top:61px;z-index:19;background:var(--bg-accent);color:var(--sun-blue);font-size:var(--fs-eyebrow);font-weight:var(--fw-semi);letter-spacing:var(--tracking-wide);text-transform:uppercase;text-align:center;padding:7px var(--s-4);line-height:var(--lh-normal)}
+.rail{position:sticky;top:125px}
+.conf b{font-weight:var(--fw-bold)}
+.bbody p a,.cta-alt a,footer a{text-decoration:underline;text-decoration-color:var(--border-strong);text-decoration-thickness:1px}
+.bbody p a:hover,.cta-alt a:hover,footer a:hover{text-decoration-color:var(--sun-orange);text-decoration-thickness:var(--radius-xs)}
+@media (max-width:640px){.conf{position:static}.sec,.block{scroll-margin-top:80px}}
+@media (max-width:920px){.rail{position:static}}
+.rlabel{margin:0 0 var(--s-3)}
+
+/* buttons: ghost at rest, primary when pressed */
+.filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-bottom:var(--s-6)}
+.filters button,.copy,#bookClose{font-family:var(--font-mono);font-size:var(--fs-eyebrow);
+  letter-spacing:var(--tracking-wide);background:transparent;color:var(--fg-2);border:1px solid var(--border-strong);
+  padding:var(--s-2) var(--s-3);cursor:pointer;border-radius:var(--radius-sm);
+  transition:border-color var(--dur-fast) var(--ease-out),background-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out)}
+.filters button:hover,.copy:hover,#bookClose:hover{border-color:var(--fg-2);color:var(--fg-1)}
+.filters button{display:inline-flex;align-items:center;gap:var(--s-2)}
+.filters button .ic{width:16px;height:16px;color:var(--fg-2)}
+.filters button .ic-batt{color:var(--green)}
+.filters button[aria-pressed="true"]{background:var(--sun-orange);
+  border-color:var(--sun-orange);color:var(--sun-blue);font-weight:500}
+.filters button[aria-pressed="true"]:hover{background:var(--orange-pop);border-color:var(--orange-pop)}
+.filters button[aria-pressed="true"] .ic{color:inherit}
+.copy.done{background:var(--green-pop);border-color:var(--green-pop);color:var(--sun-blue);font-weight:500}
+
+/* TOC rail */
+.toc{list-style:none;font-size:var(--fs-body-sm)}
+.toc li{margin-bottom:var(--s-1)}
+.toc a{display:flex;gap:var(--s-2);color:var(--fg-2);padding:var(--s-1) 0;line-height:var(--lh-snug)}
+.toc .id{font-family:var(--font-mono);font-size:var(--fs-eyebrow);color:var(--fg-3);flex:0 0 48px;padding-top:2px}
+.toc .grp{margin:var(--s-5) 0 var(--s-2);padding-top:var(--s-4);border-top:1px solid var(--border-subtle)}
+.toc .grp:first-child{margin-top:0;padding-top:0;border-top:0}
+
+/* sections */
+.sec{margin-bottom:var(--s-12);scroll-margin-top:104px}
+.sechead{display:flex;align-items:center;gap:var(--s-3);border-bottom:1px solid var(--border-default);padding-bottom:var(--s-3);flex-wrap:wrap}
+.sechead .ltr{font-family:var(--font-mono);font-weight:500;font-size:var(--fs-caption);color:var(--sun-orange);
+  background:var(--sun-blue);border-radius:var(--radius-sm);width:32px;height:32px;display:inline-flex;
+  align-items:center;justify-content:center;flex:0 0 auto}
+.sechead h2{font-size:var(--fs-h3);font-weight:var(--fw-semi);letter-spacing:var(--tracking-tight);line-height:var(--lh-snug);flex:1 1 auto}
+.secnote{font-size:var(--fs-body-sm);color:var(--fg-3);margin:var(--s-3) 0 var(--s-6);max-width:70ch;line-height:var(--lh-loose)}
+
+/* block: white card */
+.block{background:var(--bg-2);border:1px solid var(--border-default);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);
+  padding:var(--s-6) var(--s-6) var(--s-5);margin-bottom:var(--s-4);scroll-margin-top:104px}
+@media (max-width:640px){.block{padding:var(--s-5) var(--s-4) var(--s-4)}}
+.bhead{display:flex;align-items:baseline;gap:var(--s-3);flex-wrap:wrap;margin-bottom:var(--s-1)}
+.bid{font-family:var(--font-mono);font-size:var(--fs-eyebrow);font-weight:500;color:var(--fg-3);letter-spacing:var(--tracking-wide);flex:0 0 auto}
+.btitle{font-size:var(--fs-h4);font-weight:var(--fw-semi);flex:1 1 220px;line-height:var(--lh-snug)}
+.usewhen{font-size:var(--fs-body-sm);color:var(--fg-3);margin-bottom:var(--s-3);line-height:var(--lh-normal)}
+.bbody{font-size:var(--fs-body);line-height:var(--lh-loose);max-width:74ch;color:var(--fg-2);overflow-wrap:anywhere}
+.bbody p{margin-bottom:var(--s-3)}
+.bbody p:last-child{margin-bottom:0}
+.bbody ul{margin-bottom:var(--s-3);padding-left:var(--s-5)}
+.bbody li{margin-bottom:var(--s-2)}
+.bbody b{color:var(--fg-1);font-weight:var(--fw-semi)}
+.cite{font-family:var(--font-mono);font-size:var(--fs-caption);color:var(--fg-3);line-height:var(--lh-normal)}
+.flag{font-family:var(--font-mono);font-weight:500;color:var(--fg-1)}
+.bfoot{display:flex;align-items:center;gap:var(--s-3);margin-top:var(--s-4);padding-top:var(--s-3);border-top:1px solid var(--border-subtle);flex-wrap:wrap}
+.lanes{font-family:var(--font-mono);font-size:var(--fs-eyebrow);color:var(--fg-3);letter-spacing:var(--tracking-wide);text-transform:uppercase;
+  display:inline-flex;flex-wrap:wrap;gap:var(--s-1) var(--s-4);align-items:center}
+.lanes .ic{width:16px;height:16px;color:var(--fg-2)}
+.lanes .ic-batt{color:var(--green)}
+
+/* figure: white card */
+.fig{margin:0 0 var(--s-4);background:var(--bg-2);border:1px solid var(--border-default);border-radius:var(--radius-md);
+  box-shadow:var(--shadow-sm);overflow:hidden}
+.fig img{display:block;width:100%;max-width:100%;height:auto}
+.fig figcaption{font-size:var(--fs-caption);color:var(--fg-3);padding:var(--s-3) var(--s-4);line-height:var(--lh-normal)}
+
+/* source bar: inset */
+.srcbar{border:1px solid var(--border-default);background:var(--bg-3);padding:var(--s-5) var(--s-6);border-radius:var(--radius-md);margin-bottom:var(--s-4)}
+@media (max-width:640px){.srcbar{padding:var(--s-4)}}
+.srcbar h3{font-size:var(--fs-h4);font-weight:var(--fw-semi);margin-bottom:var(--s-3)}
+.srcbar ul{padding-left:var(--s-5);columns:2;column-gap:var(--s-8);font-size:var(--fs-body-sm)}
+@media (max-width:780px){.srcbar ul{columns:1}}
+.srcbar li{margin-bottom:var(--s-2);break-inside:avoid;color:var(--fg-3);overflow-wrap:anywhere}
+
+/* cta + footer */
+.cta{border-top:1px solid var(--border-default);padding:var(--s-12) 0;text-align:left}
+.cta h2{font-size:var(--fs-h3);font-weight:var(--fw-semi);letter-spacing:var(--tracking-tight);line-height:var(--lh-snug);margin-bottom:var(--s-3);max-width:22ch}
+.cta p{color:var(--fg-2);max-width:60ch;margin-bottom:var(--s-6);font-size:var(--fs-body)}
+.btn,.cta-call{display:inline-flex;align-items:center;gap:var(--s-2);cursor:pointer;font-family:var(--font-sans);
+  background:var(--sun-orange);color:var(--sun-blue);font-weight:var(--fw-semi);border:1px solid transparent;border-radius:var(--radius-sm);
+  white-space:nowrap;font-size:var(--fs-body);padding:var(--s-3) var(--s-6);
+  transition:background-color var(--dur-fast) var(--ease-out),transform var(--dur-fast) var(--ease-out),box-shadow var(--dur-fast) var(--ease-out)}
+.btn:hover,.cta-call:hover{background:var(--orange-pop);transform:translateY(-1px);box-shadow:var(--shadow-sm)}
+.btn:active,.cta-call:active{transform:translateY(1px);box-shadow:none}
+.btn .btn-ic{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.cta-alt{margin-top:var(--s-4);font-size:var(--fs-body-sm);color:var(--fg-3)}
+footer{border-top:1px solid var(--border-default);padding:var(--s-6) 0 var(--s-16);font-size:var(--fs-caption);color:var(--fg-3);line-height:var(--lh-loose)}
+
+/* header call to action: primary; open state is the dark button */
+.hd-right{display:flex;align-items:center;gap:var(--s-4)}
+.hd .cta-call{font-size:var(--fs-body-sm);padding:var(--s-2) var(--s-4)}
+.cta-call .ic{width:16px;height:16px;color:currentColor;stroke-width:1.7}
+.cta-call[aria-expanded="true"]{background:var(--sun-blue);color:var(--fg-inverse);border-color:var(--border-inverse)}
+/* dark button hover: --sun-blue lightened 6% in HSL (L 16.1% to 22.1%) is #005571 */
+.cta-call[aria-expanded="true"]:hover{background:#005571;transform:none;box-shadow:none}
+@media (max-width:700px){.hd-right .tag{display:none}}
+
+/* split booking panel: fades in with an 8px slide */
+#bookPanel{position:fixed;top:0;right:0;height:100vh;width:min(468px,100%);
+  background:var(--bg-2);border-left:1px solid var(--border-default);z-index:60;box-shadow:var(--shadow-lg);
+  transform:translateX(8px);opacity:0;visibility:hidden;
+  transition:transform var(--dur-med) var(--ease-out),opacity var(--dur-med) var(--ease-out),visibility var(--dur-med) var(--ease-out);
+  display:flex;flex-direction:column}
+body.split #bookPanel{transform:none;opacity:1;visibility:visible}
+body.split{padding-right:min(468px,100%)}
+@media (max-width:860px){body.split{padding-right:0}#bookPanel{width:100%}}
+
+#bookPanel .ph{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--s-4);
+  padding:var(--s-5) var(--s-6) var(--s-4);border-bottom:1px solid var(--border-subtle);flex:0 0 auto}
+#bookPanel .ph h2{font-family:var(--font-sans);font-size:var(--fs-h3);font-weight:var(--fw-semi);margin:0 0 var(--s-1);
+  letter-spacing:var(--tracking-normal);line-height:var(--lh-snug);color:var(--fg-1)}
+#bookPanel .ph p{margin:0;font-size:var(--fs-body-sm);color:var(--fg-3);max-width:34ch;line-height:var(--lh-normal)}
+#bookPanel .ph .u{font-family:var(--font-mono);font-size:var(--fs-caption);color:var(--fg-3);
+  display:block;margin-top:var(--s-2)}
+#bookClose{width:32px;height:32px;padding:0;flex:0 0 auto;font-family:var(--font-sans);font-size:var(--fs-body);line-height:1}
+#bookBody{flex:1 1 auto;overflow:auto;-webkit-overflow-scrolling:touch}
+#bookBody .loading{padding:var(--s-8) var(--s-6);color:var(--fg-3);font-size:var(--fs-body-sm);font-family:var(--font-mono)}
+.calendly-inline-widget{min-width:100%;height:100%;min-height:640px}
+
+/* language switch, on the dark header */
+.langsw{display:inline-flex;border:1px solid var(--border-inverse);border-radius:var(--radius-sm);overflow:hidden;
+  font-family:var(--font-mono);font-size:var(--fs-eyebrow);letter-spacing:var(--tracking-wide)}
+header .langsw a{padding:var(--s-1) var(--s-3);color:rgba(252,248,234,.64);white-space:nowrap;
+  transition:color var(--dur-fast) var(--ease-out)}
+header .langsw a:hover:not([aria-current="true"]){color:var(--fg-inverse)}
+header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--sun-blue);font-weight:500}
+/* phone header: these come after the base header rules so they win */
+@media (max-width:640px){.hd,.hd-right{gap:var(--s-3)}.hd .cta-call{padding:var(--s-2) var(--s-3)}}
+@media (max-width:420px){.hd,.hd-right{gap:var(--s-2)}.wm img{height:14px}.hd-right{flex-shrink:1;min-width:0}.cta-call{padding-left:var(--s-3);padding-right:var(--s-3)}
+  header .langsw a{padding:var(--s-1)}.hd .cta-call{font-size:var(--fs-caption);gap:var(--s-1)}}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <symbol id="i-solar" viewBox="0 0 24 24">
+    <path d="M2.6 14.2h18.8L19 6.3a1.1 1.1 0 0 0-1.05-.8H6.05A1.1 1.1 0 0 0 5 6.3L2.6 14.2Z"/>
+    <path d="M9.1 5.5 7.5 14.2M14.9 5.5l1.6 8.7M4.05 9.85h15.9"/>
+    <path d="M12 14.2v3.4M9 21.2l1.6-3.6h2.8l1.6 3.6"/>
+  </symbol>
+  <symbol id="i-batt" viewBox="0 0 24 24">
+    <rect x="2.2" y="7.2" width="16.2" height="9.6" rx="2.6"/>
+    <path d="M21.2 10.6v2.8"/>
+    <path d="M11.9 8.9 8.9 13.1h2.4l-.9 3.2 3.4-4.3h-2.5l.6-3.1Z" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-gate" viewBox="0 0 24 24">
+    <rect x="2.8" y="13.4" width="18.4" height="6.8" rx="2.2"/>
+    <path d="M6.6 16.8h.01M9.4 16.8h.01"/>
+    <path d="M15.6 16.8h2.6"/>
+    <path d="M12 13.4V9.1"/>
+    <path d="M8.9 6.7a4.4 4.4 0 0 1 6.2 0M6.4 4.2a7.9 7.9 0 0 1 11.2 0"/>
+  </symbol>
+  <symbol id="i-video" viewBox="0 0 24 24">
+    <rect x="2.4" y="6" width="13.4" height="12" rx="2.4"/>
+    <path d="M15.8 10.6 21.6 7.4v9.2l-5.8-3.2Z"/>
+  </symbol>
+  <symbol id="i-call" viewBox="0 0 24 24">
+    <path d="M15.6 21.2A15.4 15.4 0 0 1 2.8 8.4 3 3 0 0 1 5.8 5h2.1a1.5 1.5 0 0 1 1.5 1.3c.1.9.3 1.8.6 2.6a1.5 1.5 0 0 1-.34 1.58l-.9.9a12.4 12.4 0 0 0 5.86 5.86l.9-.9a1.5 1.5 0 0 1 1.58-.34c.84.3 1.72.5 2.6.6A1.5 1.5 0 0 1 21 18.1v2.1a3 3 0 0 1-3.4 3 15.5 15.5 0 0 1-2-.3Z"/>
+  </symbol>
+  <symbol id="i-eu" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9.1"/>
+    <path d="M2.9 12h18.2"/>
+    <path d="M12 2.9a13.2 13.2 0 0 1 0 18.2 13.2 13.2 0 0 1 0-18.2"/>
+    <path d="M9.3 6.1 11 4.9l.8 1.7 2.1-.5.9 1.4 2.3.2-1.5 1.7-2 .3-.3 1.6-1.8-.2-.5 2-1.5-1 .4-1.9-1.6-1Z" fill="currentColor" stroke="none"/>
+  </symbol>
+</defs></svg>
+
+<header><div class="wrap hd">
+  <a href="https://sunified.com" class="wm" aria-label="Sunified Startseite, sunified.com"><img src="/sunified-wordmark.png" alt="Sunified" width="1290" height="155"></a>
+  <span class="hd-right"><span class="langsw"><a href="/">EN</a><a href="/cn/">中文</a><a href="/kr/">한국어</a><a href="/de/" aria-current="true">Deutsch</a></span>
+    <span class="tag mono">OEM-Briefing · November 2026</span>
+    <button class="cta-call" id="bookOpen" aria-expanded="false" aria-controls="bookPanel"
+      data-cal="https://calendly.com/lgv/30-zoom-call?hide_gdpr_banner=1&background_color=003E52&text_color=FCF8EA&primary_color=FFAA00"
+      data-cal-title="30-Minuten-Gespräch buchen"
+      data-cal-note="Zoom mit Video und Bildschirmfreigabe, in LGs eigenem Raum. Genug, um zu klären, ob es passt.">
+      <svg class="ic"><use href="#i-call"></use></svg>30-Minuten-Gespräch
+    </button>
+  </span>
+</div></header>
+<div class="conf" role="note"><b>Vertraulich</b> · Sunified Group BV · Erstellt zur Erörterung mit benannten Partnern · Nicht zur Weitergabe</div>
+
+<aside id="bookPanel" aria-hidden="true" aria-label="30-Minuten-Gespräch buchen">
+  <div class="ph">
+    <div>
+      <h2>30-Minuten-Gespräch buchen</h2>
+      <p>Zoom mit Video und Bildschirmfreigabe. Wählen Sie einen Termin in Ihrer Zeitzone.</p>
+      <span class="u mono">Calendly.com/lgv</span>
+    </div>
+    <button id="bookClose" aria-label="Buchungsfenster schließen">&times;</button>
+  </div>
+  <div id="bookBody"><div class="loading">Bereit, wenn Sie es sind.</div></div>
+</aside>
+
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+  <p class="eyebrow mono keys">
+    <span class="k"><span class="tile"><svg class="ic"><use href="#i-solar"></use></svg></span>Solar</span>
+    <span class="k"><span class="tile"><svg class="ic ic-batt"><use href="#i-batt"></use></svg></span>Batterie</span>
+    <span class="k"><span class="tile"><svg class="ic"><use href="#i-gate"></use></svg></span>Gateways</span>
+    <span class="k"><span class="tile"><svg class="ic"><use href="#i-eu"></use></svg></span>Pfad · EU-Compliance</span>
+  </p>
+  <h1>Compliance ist das <em>Vertriebsinstrument</em>, nicht der Kostenposten.</h1>
+  <p class="thesis">Vier EU-Rechtsakte greifen zwischen September 2026 und 2028, und gemeinsam verändern sie, was ein Hersteller in Europa verkaufen darf. Keiner davon lässt sich mit einem Zertifikat an der Grenze erfüllen. Jeder verlangt <b>Daten, die am Gerät entstanden sein müssen und sich nachträglich nicht rekonstruieren lassen</b>. Das ist ein Problem für jeden Hersteller ohne Silizium im Produkt und ein Vorteil für die ersten, die es haben.</p>
+  </div>
+
+  </div></div></section>
+
+<section class="clock"><div class="wrap">
+  <p class="klabel mono">Die Fristen, in der Reihenfolge ihres Eintretens <span id="cdlive" class="cdlive mono"></span></p>
+  <div class="kline"></div>
+  <div class="stops">
+    <div class="stop">
+      <div class="d mono">11 SEP 2026</div>
+      <div class="t">CRA-Meldepflicht nach Art. 14</div>
+      <div class="n">Hersteller müssen aktiv ausgenutzte Schwachstellen und schwerwiegende Vorfälle an die ENISA melden. In Kraft seit 11. September 2026, auch für Produkte, die bereits auf dem Markt sind.</div>
+    </div>
+    <div class="stop soon">
+      <div class="d mono">18 FEB 2027</div>
+      <div class="t">EU-Batteriepass</div>
+      <div class="n">Pflicht für Batterien von Elektrofahrzeugen und leichten Verkehrsmitteln sowie Industriebatterien über 2 kWh. Kein Pass, kein Inverkehrbringen.</div>
+    </div>
+    <div class="stop">
+      <div class="d mono">18 AUG 2027</div>
+      <div class="t">Batterie-Sorgfaltspflichten</div>
+      <div class="n">Sorgfaltspflichten in der Lieferkette, durch VO (EU) 2025/1561 von 2025 verschoben.</div>
+    </div>
+    <div class="stop">
+      <div class="d mono">11 DEZ 2027</div>
+      <div class="t">CRA vollständig anwendbar</div>
+      <div class="n">Grundlegende Cybersicherheitsanforderungen und Konformitätsbewertung für alle Produkte mit digitalen Elementen.</div>
+    </div>
+    <div class="stop">
+      <div class="d mono">1 JAN 2028</div>
+      <div class="t">CBAM nachgelagert</div>
+      <div class="n">Der Anwendungsbereich soll wachsen. Drei Listen liegen vor, keine davon geltendes Recht, und keine enthält KN 8541.</div>
+    </div>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="shell">
+
+  <aside class="rail">
+    <p class="rlabel mono">Nach Bereich filtern</p>
+    <div class="filters" id="filters">
+      <button data-lane="all" aria-pressed="true">Alle</button>
+      <button data-lane="solar" aria-pressed="false"><svg class="ic"><use href="#i-solar"></use></svg>Solar</button>
+      <button data-lane="bess" aria-pressed="false"><svg class="ic ic-batt"><use href="#i-batt"></use></svg>BESS</button>
+      <button data-lane="gateway" aria-pressed="false"><svg class="ic"><use href="#i-gate"></use></svg>Gateway</button>
+    </div>
+    <p class="rlabel mono">Inhalt</p>
+    <ul class="toc" id="toc"></ul>
+  </aside>
+
+  <main>
+
+    <section class="sec" id="sec-a">
+      <div class="sechead"><span class="ltr mono">A</span><h2>Das regulatorische Argument</h2></div>
+      <p class="secnote">Elf Abschnitte, jeder in sich geschlossen. Lesen Sie einen oder alle elf, keiner setzt einen anderen voraus. Jede Aussage nennt ihren Rechtsakt, damit Sie sie prüfen können, ohne uns fragen zu müssen.</p>
+
+      <article class="block" id="EU-01" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-01</span><h3 class="btitle">NIS2, oder warum der Kunde Ihres Kunden nachfragt</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn ein europäischer Integrator Ihnen plötzlich einen Sicherheitsfragebogen geschickt hat.</p>
+        <div class="bbody">
+          <p>Die NIS2-Richtlinie behandelt Elektrizität als wesentlichen Sektor. Versorger, Verteilnetzbetreiber und große Integratoren in der EU sind gesetzlich verpflichtet, Cybersicherheitsrisiken <b>entlang ihrer Lieferkette</b> zu steuern, und sie erfüllen diese Pflicht, indem sie Anforderungen über ihre Verträge an Komponentenlieferanten weitergeben. Die meisten Hersteller außerhalb Europas begegnen NIS2 nicht als eigener Meldepflicht, sondern als Beschaffungshürde: dem Fragebogen, der vor der Bestellung eintrifft, und der Klausel, die ihm folgt.</p>
+          <p>Die Meldung von Vorfällen läuft nach einem engen Zeitplan, mit einer Frühwarnung binnen 24 Stunden nach einem erheblichen Sicherheitsvorfall. Einen Lieferanten, der diesen Zeitplan nicht unterstützen kann, muss der Integrator seiner Aufsichtsbehörde erklären.</p>
+          <p class="cite">Richtlinie (EU) 2022/2555 · <a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">eur-lex.europa.eu/eli/dir/2022/2555/oj</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS · Gateway</span></div>
+      </article>
+
+      <article class="block" id="EU-02" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-02</span><h3 class="btitle">Cyber Resilience Act, der Rechtsakt, der den Hersteller direkt bindet</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn Sie irgendein vernetztes Produkt liefern: Wechselrichter, Gateway, BMS, Monitoring-Platine.</p>
+        <div class="bbody">
+          <p>NIS2 trifft den Betreiber. Der CRA trifft <b>Sie</b>. Für jedes Produkt mit digitalen Elementen, das auf dem EU-Markt bereitgestellt wird, trägt der Hersteller Pflichten: sichere Standardkonfiguration, Behandlung von Schwachstellen während des Unterstützungszeitraums, eine Software-Stückliste (SBOM) und eine CE-Kennzeichnung auf Grundlage einer Konformitätsbewertung.</p>
+          <p>Zwei Termine zählen. Der <span class="flag">11. September 2026</span>, an dem die Meldepflicht nach Artikel 14 beginnt: Aktiv ausgenutzte Schwachstellen und schwerwiegende Vorfälle sind der ENISA und dem zuständigen CSIRT zu melden, mit einer Frühwarnung binnen 24 Stunden. Der <span class="flag">11. Dezember 2027</span>, ab dem die grundlegenden Anforderungen und die Konformitätsbewertung vollständig gelten.</p>
+          <p>Die Meldung läuft über die <b>einheitliche Meldeplattform</b> (Single Reporting Platform) der ENISA, die am selben Tag in Betrieb ging. Und lesen Sie Artikel 69(3), bevor Sie annehmen, dass es nur um künftige Produkte geht: Die Meldepflicht erstreckt sich auf <b>jedes erfasste Produkt, das bereits auf dem EU-Markt ist</b>. Hardware, die Sie vor Jahren geliefert haben, fällt in das 24-Stunden-Fenster, sobald eine Ausnutzung entdeckt wird.</p>
+          <p>Die praktische Folge für einen Hardwarehersteller: Eine Richtlinie zur koordinierten Offenlegung von Schwachstellen und ein benannter Sicherheitskontakt sind keine gute Praxis mehr, sondern Zugangsvoraussetzung.</p>
+          <p class="cite">Verordnung (EU) 2024/2847 · <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj">eur-lex.europa.eu/eli/reg/2024/2847/oj</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+
+      <article class="block" id="EU-03" data-lane="all solar gateway">
+        <div class="bhead"><span class="bid mono">EU-03</span><h3 class="btitle">Network Code on Cybersecurity, wo Wechselrichterflotten erfasst werden</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn Ihre Geräte aggregiert betrieben werden: DER-Portfolios, virtuelle Kraftwerke, flottengesteuerte Wechselrichter.</p>
+        <div class="bbody">
+          <p>Neben den horizontalen Regeln gibt es einen sektorspezifischen Netzkodex für die Cybersicherheit grenzüberschreitender Stromflüsse. Für Hardwarehersteller ist er wichtig, weil er das Instrument ist, das <b>aggregierte Flotten</b> erreicht, also Tausende kleiner Geräte unter einem Steuerkanal, und nicht nur große Anlagen. Wenn Ihr Gateway oder Wechselrichter in großer Zahl fernsteuerbar ist, liegt es in einem Risikoperimeter, den jemand nun förmlich bewerten muss.</p>
+          <p>Lesen Sie den Zeitplan genau. Die 4-Stunden-Frist für Vorfälle in Art. 38(3) ist real, sie bindet aber nur Einrichtungen mit hoher und kritischer Auswirkung, und deren verbindliche Identifizierung ist erst zum <b>13. Juni 2028</b> fällig. Wer heute eine 4-Stunden-Lieferantenfrist von Ihnen verlangt, ist dem Rechtsakt voraus.</p>
+          <p class="cite">Delegierte Verordnung (EU) 2024/1366 der Kommission · <a href="https://eur-lex.europa.eu/eli/reg_del/2024/1366/oj">eur-lex.europa.eu/eli/reg_del/2024/1366/oj</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · Gateway</span></div>
+      </article>
+
+      <article class="block" id="EU-04" data-lane="all solar gateway">
+        <div class="bhead"><span class="bid mono">EU-04</span><h3 class="btitle">Die Position der Branche selbst</h3></div>
+        <p class="usewhen">Das eine Dokument, das Sie lesen sollten, wenn das nach einer Idee eines europäischen Bürokraten aussieht.</p>
+        <div class="bbody">
+          <p>Hier drängen nicht Regulierer gegen die Branche. Im Juli 2024 veröffentlichte SolarPower Europe eine eigene Position und forderte eine harmonisierte Cybersicherheits-Basis für die Photovoltaik: stärkere Governance unter NIS2, Produktsicherheit über den CRA, <b>eine eigene Norm für dezentrale Energieanlagen</b>, operative PV-Daten innerhalb der EU oder gleichwertiger Sicherheitsjurisdiktionen und eine Überwachungsebene auf EU-Ebene für herstellergesteuerte Geräte wie Wechselrichter.</p>
+          <p>Lesen Sie das als Prognose. Wo der Branchenverband eine Basis fordert, kommt eine Basis.</p>
+          <p class="cite"><a href="https://www.solarpowereurope.org/advocacy/position-papers/setting-a-harmonised-cybersecurity-baseline-for-solar-pv">Positionspapier</a> · <a href="https://api.solarpowereurope.org/uploads/Solar_Power_Europe_2024_A_harmonised_cybersecurity_baseline_for_solar_PV_cbfbbd0f1b.pdf">PDF, 11. Juli 2024</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · Gateway</span></div>
+      </article>
+
+      <article class="block" id="EU-05" data-lane="all bess">
+        <div class="bhead"><span class="bid mono">EU-05</span><h3 class="btitle">Batteriepass, die harte Schwelle am 18. Februar 2027</h3></div>
+        <p class="usewhen">Lesen Sie das zuerst, wenn Sie Batterie- oder BESS-Packs montieren.</p>
+        <div class="bbody">
+          <p>Ab dem <span class="flag">18. Februar 2027</span> muss jede Batterie für Elektrofahrzeuge und leichte Verkehrsmittel sowie jede Industriebatterie über 2 kWh, die auf dem EU-Markt in Verkehr gebracht wird, einen digitalen Batteriepass tragen, erreichbar über einen QR-Code auf der Batterie selbst. Der Pass enthält eine eindeutige Kennung, Modell und technische Merkmale, den CO2-Fußabdruck je Produktionsstandort und Charge sowie Leistungs- und Haltbarkeitsdaten, mit abgestuftem Zugang für Öffentlichkeit, Behörden und Verwerter am Lebensende.</p>
+          <p>Die Erklärung zum CO2-Fußabdruck gilt 18 Monate nach Inkrafttreten des späteren der beiden Rechtsakte, von denen sie abhängt, des delegierten Rechtsakts und des Durchführungsrechtsakts, und die Kommission hat beide noch nicht erlassen. Die Sorgfaltspflichten folgen am <span class="flag">18. August 2027</span>, durch die Verordnung (EU) 2025/1561 von 2025 verschoben.</p>
+          <p>Der kommerzielle Punkt ist nicht der Pass. Er liegt darin, dass <b>CO2- und Lebenszyklusdaten auf Chargenebene existieren müssen, bevor das Pack die Linie verlässt</b>. Sie nachträglich aus ERP-Daten zu rekonstruieren ist genau das, was Prüfer finden sollen.</p>
+          <p>Eine Batteriepflicht gilt bereits. Seit dem <span class="flag">18. August 2024</span> verlangt Artikel 14, dass das Batteriemanagementsystem eines stationären Speichersystems aktuelle Daten zu Gesundheitszustand und erwarteter Lebensdauer vorhält, lesbar für den Käufer und für jeden, der in seinem Auftrag handelt. Der Versicherer oder Kreditgeber eines Käufers kann sich auf diese Daten nur verlassen, wenn sie nachträglich nicht bearbeitet werden können.</p>
+          <p>Diese Mechanik reicht inzwischen über Batterien hinaus. Die Global Battery Alliance und die Solar Stewardship Initiative haben am 22. September 2026 eine Absichtserklärung unterzeichnet, um Rückverfolgbarkeit, Prüfung und Nachhaltigkeitsberichterstattung in beiden Sektoren abzustimmen. Damit steht das Passdenken vor den Modulherstellern, lange bevor die ESPR es dorthin bringt. Siehe <a href="#EU-07">EU-07</a>.</p>
+          <p class="cite">Verordnung (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">eur-lex.europa.eu/eli/reg/2023/1542/oj</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">BESS</span></div>
+      </article>
+
+      <article class="block" id="EU-06" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-06</span><h3 class="btitle">ESPR, das Passmodell über Batterien hinaus</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn Sie Module herstellen und Batterien für das Problem anderer halten.</p>
+        <div class="bbody">
+          <p>Die Ökodesign-Verordnung für nachhaltige Produkte ist der Rahmen, der den Batteriepass zu einem digitalen Produktpass für weitere Produktgruppen verallgemeinert, festgelegt durch delegierte Rechtsakte in den kommenden Jahren. Für die Photovoltaik ist sie das Instrument, das man beobachten muss: Sie bringt Anforderungen an CO2, Haltbarkeit, Reparierbarkeit und Rezyklatanteil auf Produktebene und ändert die Batterieverordnung direkt.</p>
+          <p>Heute bindet die ESPR Solarmodule nicht. Das Risiko liegt darin, dass der Mechanismus nun existiert und sich zuerst an Batterien bewährt hat.</p>
+          <p class="cite">Verordnung (EU) 2024/1781 · <a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj">eur-lex.europa.eu/eli/reg/2024/1781/oj</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+
+      <article class="block" id="EU-07" data-lane="all solar">
+        <div class="bhead"><span class="bid mono">EU-07</span><h3 class="btitle">Solar Stewardship Initiative, das Prüfregime, das Käufer bereits nutzen</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn Sie Module in europäische Ausschreibungen für Großanlagen verkaufen.</p>
+        <div class="bbody">
+          <p>Vor jeder verbindlichen Regulierung haben sich europäische Projektentwickler, Käufer und Finanzierer auf die ESG-Norm und die Norm zur <b>Rückverfolgbarkeit der Lieferkette</b> der Solar Stewardship Initiative als den Nachweis geeinigt, den sie akzeptieren. Rückverfolgbarkeit bedeutet hier eine dokumentierte Produktkette vom Polysilizium über Wafer und Zelle bis zum Modul, also genau das, was die meisten Lieferketten nicht nachweisen können, weil der Datensatz nie an die physische Einheit gebunden war.</p>
+          <p>Diese Norm ist freiwillig, und sie ist diejenige, die bereits in Ausschreibungsbedingungen auftaucht. Hier kann sich ein Hersteller schon in diesem Jahr abheben und nicht erst 2028.</p>
+          <p>Am <span class="flag">22. September 2026</span> haben die SSI und die <b>Global Battery Alliance</b> in Brüssel eine Absichtserklärung zu Rückverfolgbarkeit der Lieferkette, Nachhaltigkeitsprüfung, Einbindung von Interessengruppen und Kompetenzaufbau unterzeichnet. Darin genannt sind gemeinsame Leitfäden, Webinare und Workshops, Austausch zwischen Arbeitsgruppen sowie Pilotinitiativen zu verantwortungsvoller Beschaffung, Rückverfolgbarkeit und Nachhaltigkeitsberichterstattung. Die GBA bringt ihre praktische Erfahrung aus dem Batteriepass auf die Solarseite des Tisches. Das erste öffentliche Ergebnis ist ein gemeinsames Webinar mit dem Global Solar Council am <span class="flag">21. Oktober 2026</span> über Batteriepässe für Solar- und Energiespeicher.</p>
+          <p>Das eigene Dashboard der SSI, Stand <span class="flag">16. Oktober 2026</span>: 79 Bewertungen, 23 zertifizierte Standorte, davon 13 nach beiden Normen zertifiziert, und noch kein zertifizierter Wafer-, metallurgischer Silizium- oder Quarzstandort. Dem gegenüber haben sich die Herstellermitglieder verpflichtet, dass <b>mindestens 80 % der Module, die sie in den EWR, das Vereinigte Königreich und die Schweiz liefern, bis zum 1. Januar 2027 aus Standorten stammen, die nach beiden Normen zertifiziert sind</b>, und alle bis zum 1. Januar 2028. Die Lücke ist der vorgelagerte Nachweis, der Datensatz, der sich nachträglich am schwersten rekonstruieren lässt.</p>
+          <p>Lesen Sie das als Richtung. <b>Die Rückverfolgbarkeitsregime für Solar und Batterien laufen auf ein einziges Nachweismodell zu.</b> Ein Hersteller, der für jedes einen eigenen Prüfpfad aufbaut, baut das Falsche zweimal. Die Position, die mit der Zeit günstiger wird, ist ein bestätigter Datensatz je physischer Einheit, den beide Regime lesen können.</p>
+          <p class="cite"><a href="https://www.solarstewardshipinitiative.org/ssi-standards/supply-chain-traceability-standard/">solarstewardshipinitiative.org, Norm zur Rückverfolgbarkeit der Lieferkette</a> · <a href="https://www.solarstewardshipinitiative.org/news/the-solar-stewardship-initiative-and-global-battery-alliance-sign-partnership-to-advance-responsible-energy-supply-chains/">Partnerschaft von SSI und GBA, 22. September 2026</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar</span></div>
+      </article>
+
+      <article class="block" id="EU-08" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-08</span><h3 class="btitle">CBAM, präzise dargestellt</h3></div>
+        <p class="usewhen">Lesen Sie das, bevor Ihnen jemand erklärt, die CO2-Grenzabgabe gelte für Ihre Module.</p>
+        <div class="bbody">
+          <p>CBAM ist am <span class="flag">1. Januar 2026</span> in seine endgültige Phase eingetreten. Erfasst sind Zement, Eisen und Stahl, Aluminium, Düngemittel, Strom und Wasserstoff. <b>Solarmodule und Batterien sind nicht erfasst.</b></p>
+          <p>Ihr heute wirksames Risiko ist der <b>Aluminiumrahmen</b> (KN 7604, 7606, 7610) und das <b>Montagegestell aus Stahl</b> (KN 7308, 7318). Das sind bereits CBAM-Waren. Das Modul selbst, KN 8541 43 00, ist es nicht.</p>
+          <p>Ab dem 1. Januar 2028 soll der Anwendungsbereich wachsen, und drei Listen liegen vor: die der Kommission vom Dezember 2025 (rund 180 KN-Codes), die allgemeine Ausrichtung des Rates vom 12. Juni 2026 und die des Umweltausschusses des Europäischen Parlaments vom 6. Juli 2026 (277 weitere Codes). Zusammen erfassen sie <b>Photovoltaik-Generatoren</b> (KN 8501 71 00, 8501 72 00, 8501 80 00), <b>Wechselrichter über 7,5 kVA</b> (KN 8504 40 86) und Wärmepumpen. <b>Keine der drei Listen enthält KN 8541.</b> Keine davon ist bereits geltendes Recht, und die endgültige Liste wird in Verhandlungen zwischen Parlament und Rat festgelegt, deren Abschluss nicht vor Ende 2026 erwartet wird.</p>
+          <p>Das zu beobachtende Risiko ist also ein <b>Einreihungsrisiko</b>, kein politisches. Ein Produkt, das als Photovoltaik-Generator gebaut und angemeldet wird, fällt unter die Liste des Ausschusses; dasselbe Silizium, als Modul verkauft, nicht. Wenn Sie integrieren, holen Sie eine verbindliche Zolltarifauskunft (vZTA) ein, statt es anzunehmen.</p>
+          <p class="cite"><a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en">taxation-customs.ec.europa.eu, CBAM</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+
+      <article class="block" id="EU-09" data-lane="all bess solar">
+        <div class="bhead"><span class="bid mono">EU-09</span><h3 class="btitle">GBA-Batteriepass, das Zertifikat über dem gesetzlichen</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn ein europäischer Käufer fragt, in welchem Nachhaltigkeitssystem Ihre Packs geführt werden.</p>
+        <div class="bbody">
+          <p>Der EU-Pass ist ein gesetzlicher Datensatz. Die <b>Global Battery Alliance</b> baut das freiwillige Zertifikat, das darauf aufsetzt: eine Bewertung auf Produktebene für jede Batterie, gebildet aus Standortberichten entlang der Lieferkette anhand von 18 Benchmark-Modulen, unabhängig verifiziert, mit Start des Systems <span class="flag">Anfang 2027</span>. Die operativen Erprobungen 2026 liefen mit 17 Lieferkettenpartnerschaften, deren Zellhersteller 80 % der Weltproduktion stellen, darunter CATL, CALB, HiTHIUM, Jinko ESS, REPT BATTERO, Sunwoda, EVE Energy und Gotion.</p>
+          <p>Die Prüfkette folgt durchgehend ISO. Die GBA ist Programmeigner nach ISO 17067, Verifizierer sind nach ISO 17029 akkreditiert, Zertifizierer nach ISO 17065, und das Zeichen auf der physischen Batterie folgt ISO 17030. Die Verifizierung erfolgt risikobasiert in Stichproben, ein Standort wird also nicht jedes Jahr geprüft, und der Datensatz zwischen den Prüfungen muss für sich allein bestehen.</p>
+          <p>Die Erprobungen brachten zwei Erkenntnisse, die für einen Pack-Hersteller zählen: Datenaustausch in der Lieferkette erfordert keine uneingeschränkte Datenweitergabe, und erst die unabhängige Verifizierung lässt das Ergebnis bei Käufern zählen. HiTHIUM berichtete beim Webinar von GBA, SSI und Global Solar Council am 21. Oktober 2026 aus den Erprobungen und ergänzte drei weitere: Rückverfolgbarkeit an physische Materialchargen binden, Offenlegung abstufen, damit vertrauliche Daten geschützt bleiben, und keine Schonfrist für fehlende Daten erwarten, sobald der QR-Code gedruckt ist.</p>
+          <p><b>Alle fünf beschreiben den Datensatz, nicht den Bericht.</b> Eine bei der Herstellung gebundene Einheitsidentität, signierte Daten, die ein Verifizierer prüfen kann, ohne die Eingaben eines Wettbewerbers zu sehen, und die Bestätigung des Verifizierers, im selben Datensatz festgehalten. Einmal gebaut, dient er dem gesetzlichen Pass, dem GBA-Zertifikat und auf der Solarseite der SSI-Prüfung.</p>
+          <p class="cite">GBA, Battery Benchmarks, Beta-Version, September 2025 · <a href="https://www.globalbattery.org/2026-battery-passport-pilots/">globalbattery.org, Batteriepass-Piloten 2026</a> · <a href="https://www.solarstewardshipinitiative.org/events/joint-webinar-from-regulation-to-readiness-battery-passports-for-solar-and-energy-storage/">Webinar von GBA, SSI und GSC, 21. Oktober 2026</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">BESS · Solar</span></div>
+      </article>
+
+      <article class="block" id="EU-10" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-10</span><h3 class="btitle">Kryptografisches Inventar, die Prüfposition hinter NIS2 und CRA</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn ein Versorger, Versicherer oder eine benannte Stelle fragt, wie Ihre Geräte Schlüssel über eine zwanzigjährige Nutzungsdauer verwalten.</p>
+        <div class="bbody">
+          <p>NIS2 Artikel 21(2)(h) verlangt Konzepte und Verfahren für den Einsatz von Kryptografie. CRA Anhang I verlangt, dass ein Produkt die Vertraulichkeit und Integrität seiner Daten schützt und während des gesamten Unterstützungszeitraums Sicherheitsupdates erhält. Bei europäischer Energietechnik liegt <b>die Compliance-Lücke nicht mehr in der Policy, sondern im kryptografischen Inventar</b>: Anlagen mit 15 bis 25 Jahren Lebensdauer werden noch immer mit RSA-2048 und TLS 1.2 als Basis ausgeliefert, mit Schlüsseln als Software im Flash und mit nicht authentifizierten RS-485 / Modbus RTU-Anlagenbussen, die Secure SunSpec Modbus ausdrücklich auf eine künftige Revision verschiebt.</p>
+          <p>Regulierer und Versicherer beginnen zu fragen, ob ein OEM jeden Signaturschlüssel vom Silizium bis zum Feld-Update nachweisen kann und ob Hardware mit 20 Jahren Lebensdauer einen Post-Quanten-Übergang übersteht. <i>Eine Bestätigung auf Papier beantwortet diese Prüfung nicht; ein hardwareverankertes Schlüssel-Lebenszyklusmanagement an der Anlage schon.</i></p>
+          <p class="cite">NIS2 Art. 21(2)(h), Richtlinie (EU) 2022/2555 · <a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">eur-lex.europa.eu</a> · CRA Anhang I, Verordnung (EU) 2024/2847 · <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj">eur-lex.europa.eu</a> · NIST FIPS 203, 204 und 205 · SunSpec Cybersecurity Certification Release 2024 und Secure SunSpec Modbus (Okt. 2026)</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS · Gateway</span></div>
+      </article>
+
+      <article class="block" id="EU-11" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-11</span><h3 class="btitle">Transatlantischer Spiegel: die FCC Covered List der USA für im Ausland gefertigte Wechselrichter</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn Ihre Hardware sowohl in europäische als auch in nordamerikanische Märkte geht.</p>
+        <div class="bbody">
+          <p>Europa handelt nicht allein. Am <span class="flag">28. Juli 2026</span> hat die US Federal Communications Commission im Ausland gefertigte Wechselrichter in ihre Covered List aufgenommen und den Eintrag am 20. August 2026 auf netzgekoppelte Wechselrichter (utility-interactive nach UL 1741) mit einer Komponente zur Fernkommunikation eingegrenzt. Ein neues Modell in diesem Umfang erhält keine FCC-Gerätezulassung mehr, es sei denn, das Department of War oder das Department of Homeland Security erteilt eine Conditional Approval. Antragsteller legen Eigentümerstruktur, Stückliste, Ursprungsland von Komponenten, Software und Firmware sowie einen befristeten Plan für eine Fertigung in den USA offen. Anträge sind bis zum 1. Januar 2028 einzureichen.</p>
+          <p>Für asiatische Hersteller von Solar-, BESS- und Gateway-Technik, die sowohl nach Europa als auch nach Nordamerika liefern, gilt: <i>Eine ab Werk signierte Geräteidentität mit Herkunftsnachweis der Komponenten bedient den europäischen Nachweisstrang und stützt die Lieferkettenangaben, die die US-Prüfung verlangt</i>.</p>
+          <p class="cite">FCC Public Notice DA 26-786, 28. Juli 2026 · <a href="https://docs.fcc.gov/public/attachments/DA-26-786A1.pdf">docs.fcc.gov</a> · FCC DA 26-870, 20. August 2026 · <a href="https://docs.fcc.gov/public/attachments/DA-26-870A1.pdf">docs.fcc.gov</a> · Whitepaper der SunSpec Alliance zur FCC Conditional Approval für im Ausland gefertigte Wechselrichter, 30. Juli 2026 · <a href="https://sunspec.org/white-papers/">sunspec.org</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS · Gateway</span></div>
+      </article>
+
+      <div class="srcbar">
+        <h3>Die Primärquellen an einem Ort</h3>
+        <ul>
+          <li><a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">NIS2, Richtlinie (EU) 2022/2555</a></li>
+          <li><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj">Cyber Resilience Act, VO (EU) 2024/2847</a></li>
+          <li><a href="https://eur-lex.europa.eu/eli/reg_del/2024/1366/oj">Network Code on Cybersecurity, VO (EU) 2024/1366</a></li>
+          <li><a href="https://www.solarpowereurope.org/advocacy/position-papers/setting-a-harmonised-cybersecurity-baseline-for-solar-pv">SolarPower Europe, Cyber-Basis für Photovoltaik</a></li>
+          <li><a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">Batterieverordnung, VO (EU) 2023/1542</a></li>
+          <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj">ESPR, VO (EU) 2024/1781</a></li>
+          <li><a href="https://www.solarstewardshipinitiative.org/ssi-standards/supply-chain-traceability-standard/">Solar Stewardship Initiative, Rückverfolgbarkeit</a></li>
+          <li><a href="https://www.solarstewardshipinitiative.org/news/the-solar-stewardship-initiative-and-global-battery-alliance-sign-partnership-to-advance-responsible-energy-supply-chains/">SSI und Global Battery Alliance, Absichtserklärung vom 22. September 2026</a></li>
+          <li><a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en">CBAM, Europäische Kommission</a></li>
+          <li><a href="https://www.globalbattery.org/media/publications/gba-batterybenchmarks-final-web-resolution-duplicate.pdf">Global Battery Alliance, Battery Benchmarks, Beta-Version</a></li>
+          <li><a href="https://www.globalbattery.org/2026-battery-passport-pilots/">GBA, operative Batteriepass-Erprobungen 2026</a></li>
+          <li><a href="https://www.solarstewardshipinitiative.org/certified-sites/">Solar Stewardship Initiative, zertifizierte Standorte</a></li>
+          <li><a href="https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj/eng">Durchführungsbeschluss (EU) 2026/1736, harmonisierte DPP-Normen einschl. EN 18220</a></li>
+          <li><a href="https://solaralliance.eu/wp-content/uploads/2024/11/ESIA-PV-Passport-II.pdf">European Solar PV Industry Alliance, Empfehlung zum PV-Pass</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="sec-b">
+      <div class="sechead"><span class="ltr mono">B</span><h2>Wie wir mit Herstellern arbeiten</h2></div>
+      <p class="secnote">Zwei Abschnitte: wie die kommerzielle Vereinbarung aussieht, und ein Absatz, den Sie ohne Umschreiben an eine Kollegin oder einen Kollegen weiterleiten können.</p>
+
+      <article class="block" id="GTM-02" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">GTM-02</span><h3 class="btitle">Das Kooperationsmodell, in einem Absatz</h3></div>
+        <p class="usewhen">Was es kostet und woher das Geld tatsächlich kommt.</p>
+        <div class="bbody">
+          <p>Unser Modell ist bewusst einfach. Der UNITY-Chip geht zum Selbstkostenpreis in die Stückliste des Herstellers. Wir verdienen keine Marge am Silizium. Geteilt werden die Erlöse aus dem Daten- und API-Abonnement, das der verifizierte Datenstrom über die Lebensdauer der Anlage erzeugt, bezahlt von denen, die die Daten brauchen: Versicherer, Finanzierer, Anlageneigentümer und Händler. Sunified bringt die europäische Nachfrageseite, der Hersteller bringt die Fertigung. Der Hersteller gewinnt eine Compliance- und Finanzierungsposition, die sich nicht als Dienstleistung kaufen lässt, weil die Daten in der Fabrik entstehen müssen.</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+
+      <article class="block" id="GTM-03" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">GTM-03</span><h3 class="btitle">Leiten Sie das an eine Kollegin oder einen Kollegen weiter</h3></div>
+        <p class="usewhen">So geschrieben, dass die Weitergabe Sie nichts kostet.</p>
+        <div class="bbody">
+          <p>Sunified ist ein Amsterdamer Unternehmen, das einen Sicherheitschip in Solarmodule und Batteriepacks einbaut, damit Erzeugungs-, Identitäts- und CO2-Daten kryptografisch am Gerät erfasst werden, statt später aus Tabellen rekonstruiert zu werden. Gesucht werden Hersteller, die sich in Europa positionieren wollen, während Batteriepass, Cyber Resilience Act und CO2-Regeln auf Produktebene zwischen 2026 und 2028 in Kraft treten. Der Chip geht zum Selbstkostenpreis in die Stückliste des Herstellers; Sunified bringt die europäischen Käufer, Versicherer und Finanzierer, die die verifizierten Daten brauchen. Gründer ist Leon Gerard Vandenberg, der in Shenzhen gelebt und gearbeitet hat und in europäischer Zeitzone arbeitet. Zwanzig Minuten wert.</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+    </section>
+
+    <section class="sec" id="sec-c">
+      <div class="sechead"><span class="ltr mono">C</span><h2>Was UNITY tatsächlich ist</h2></div>
+      <p class="secnote">Vom Satz, der es beschreibt, bis zu dem Detail, nach dem ein Hardware-Ingenieur als Drittes fragt, und den fünf Fragen, die es beantwortet.</p>
+
+      <figure class="fig">
+        <img src="../unity-five-questions.jpg" width="1600" height="900" loading="lazy" alt="UNITY, fünf Fragen: vertrauenswürdige Hardware, Messung und Monitoring, Datensätze und offene Stacks, Inspektion, rechtliche Hülle">
+        <figcaption>Die fünf Fragen aus UNI-05 in einem Bild: fünf Gruppen von Unternehmen, ein signierter Messwert am Ort der Produktion.</figcaption>
+      </figure>
+
+      <article class="block" id="UNI-01" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-01</span><h3 class="btitle">Die Kurzbeschreibung</h3></div>
+        <p class="usewhen">Hier beginnen.</p>
+        <div class="bbody">
+          <p>Der UNITY-Sensor von Sunified sitzt im Modul, im Batteriepack oder im Gateway und erfasst einen kryptografischen Nachweis von Energieerzeugung und Geräteidentität an der Quelle. Jedes Elektron erzeugt ein Byte an Daten. Er erzeugt Genesis-Daten: hochauflösend, auf Modulebene, sicher, vertrauenswürdig und verifiziert, von der Fabrikhalle über den Einsatz bis zum Recycling. Eine verifizierte Datenquelle, darauf aufbauend mehrere sich verstärkende Erlösströme.</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+
+      <article class="block" id="UNI-02" data-lane="all bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-02</span><h3 class="btitle">Silizium und Sicherheitsniveau</h3></div>
+        <p class="usewhen">Für Hardware- und Sicherheitsingenieure.</p>
+        <div class="bbody">
+          <p>UNITY basiert auf einem Silicon Labs EFR32MG24B mit Secure Vault High und bietet einen Hardware-Vertrauensanker, sichere Schlüsselspeicherung und Secure Boot. Darauf ruht eine CRA-Konformitätsaussage, und diese Zusicherung muss ein NIS2-verpflichteter Integrator bei einem Lieferanten sehen. Silicon Labs Secure Vault in der Series-2-Familie hält <b>PSA Certified Level 3</b>, als erste IoT-Sicherheitslösung auf dieser Stufe, mit unabhängigen Penetrationstests durch Riscure (heute Teil von Keysight Technologies). Die Ausrichtung an IEC 62443 läuft über unseren Integrationspartner.</p>
+          <p>Heute als Optionsplatine im Einsatz, mit einem Pfad zur Integration auf der Hauptplatine. Sunified ist Autor der Firmware und nach dem CRA selbst Hersteller. Damit liegen die Melde- und Schwachstellenpflichten für unseren Teil des Stacks bei uns und nicht beim OEM.</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">BESS · Gateway</span></div>
+      </article>
+
+      <article class="block" id="UNI-03" data-lane="all solar">
+        <div class="bhead"><span class="bid mono">UNI-03</span><h3 class="btitle">Datenpfad, vom Modul zum Käufer</h3></div>
+        <p class="usewhen">Wie die Daten das Feld verlassen.</p>
+        <div class="bbody">
+          <p>Der Chip misst Temperatur, Spannung und Strom am Modul. Ein Bluetooth-Mesh leitet die Messwerte über das Feld zu Gateways, die einen signierten Datenstrom an die Sunified-API übermitteln. Weil jeder Messwert am Gerät signiert wird, ist der Datensatz auf seinem gesamten Weg manipulationserkennbar. Das ist der Unterschied zwischen Telemetrie und Beweis.</p>
+          <p>Was darauf aufsetzt: vorausschauende Wartung und Ertrag, Versicherung und Finanzierung auf Anlagenebene sowie der Nachweis der Produktkette hinter Rückverfolgbarkeits- und CO2-Aussagen. Es geht um die Wahrheit auf Modulebene statt um das Aggregat auf Wechselrichterebene. Aggregierte Daten sagen nicht, welches Modul, und jede nachgelagerte Aussage muss wissen, welches Modul.</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar</span></div>
+      </article>
+
+      <article class="block" id="UNI-04" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-04</span><h3 class="btitle">Das Eigentumsargument</h3></div>
+        <p class="usewhen">Für Zielgruppen aus CO2-Zertifikaten, Versicherung und Recht. Das unterscheidende Argument, nicht das technische.</p>
+        <div class="bbody">
+          <p>Ein Jahrhundert Disziplin in der Produktkette ist der Grund, warum Öl mit Zuversicht finanziert, versichert und gehandelt wird. Das Solarelektron hat nichts davon. Sunified will Solar zu einer vertrauenswürdigen Anlageklasse machen, für OEMs, Erzeuger, Eigentümer, Finanzierer und Versicherer dezentraler Solar- und Batterieanlagen.</p>
+          <p>Die Folge ist rechtlich, nicht nur technisch. Wo Erzeugung und Verwahrung am Gerät bestätigt sind, wird ein gestohlenes oder doppelt gezähltes CO2-Zertifikat zum <b>Eigentumsdelikt statt zur Vertragsverletzung</b>: verfolgbar, versicherbar und rückholbar. Ein CO2-Zertifikat ist nur so belastbar wie die Messung dahinter.</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+
+      <article class="block" id="UNI-05" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-05</span><h3 class="btitle">Fünf Fragen, ein Messwert</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn jemand fragt, wer der Wettbewerb ist.</p>
+        <div class="bbody">
+          <p>Ein Batteriepass, ein SSI-Zertifikat, ein Garantiefall, eine Versicherungsleistung und eine grüne Anleihe brauchen alle Antworten auf fünf Fragen zum selben Messwert. Heute beantworten fünf Gruppen von Unternehmen jeweils eine davon.</p>
+          <ul>
+            <li><b>Ist dieses Gerät echt?</b> Vertrauenswürdige Hardware: Hersteller von Secure Elements und Identitätschips. UNITY hält einen auf dem Die erzeugten Schlüssel, offline prüfbar.</li>
+            <li><b>Was tut dieses Modul oder Pack?</b> Messung und Monitoring: Anbieter von Wechselrichtern, Optimierern, BMS und Monitoring. UNITY misst und signiert an der Quelle.</li>
+            <li><b>Was sagt der Datensatz?</b> Datensätze und offene Stacks: Pass- und Rückverfolgbarkeitsplattformen. Mit UNITY beginnt der Pass mit einer Messung, nicht mit einem Tastendruck.</li>
+            <li><b>Hat ein Mensch es geprüft?</b> Inspektion: benannte Stellen und Prüfunternehmen. UNITY ergänzt eine Prüfung, die kontinuierlich, gerätebezogen und maschinell verifizierbar ist.</li>
+            <li><b>Kann dieser Messwert besessen, verkauft, besichert und zurückgeholt werden?</b> Rechtliche Hülle: Register und Tokenisierungsplattformen. Mit UNITY hat die Hülle etwas Echtes im Inneren.</li>
+          </ul>
+          <p>Photovoltaik und BESS brauchen dieselben fünf Antworten, über Stewardship, CBAM und Cyber hinweg. <b>UNITY beantwortet alle fünf mit einer Signatur am Ort der Produktion.</b> Die fünf Gruppen sind unsere Partner, Lieferanten und Kunden, nicht unsere Wettbewerber.</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Alle Bereiche</span></div>
+      </article>
+
+      <article class="block" id="UNI-06" data-lane="all bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-06</span><h3 class="btitle">Zwei Silizium-Stufen: Volumen-Mesh heute, Common-Criteria-Zusicherung, wo die Beschaffung sie verlangt</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn eine Ausschreibung nach EnWG &sect; 5c(1), nach belgischem CyFun Essential oder für ein militärisches Microgrid Common Criteria AVA_VAN.4 oder höher verlangt.</p>
+        <div class="bbody">
+          <p>Kein kommerziell verfügbarer Funk-SoC vereint heute Wirepas-Massive-Mesh-Unterstützung und ein Common-Criteria-Zertifikat (auf dem Common Criteria Portal erscheinen null zertifizierte Wirepas-Bausteine von Silicon Labs und Nordic). Sunified spricht das direkt an, statt es zu verschleiern:</p>
+          <ul>
+            <li><b>Volumenstufe (heute in Auslieferung):</b> Silicon Labs EFR32MG24B mit Secure Vault High (<b>PSA Certified Level 3</b>, AVA_VAN.3), ausgelegt für PV-Module, BESS-Packs und Standard-Gateways in hohen Stückzahlen.</li>
+            <li><b>Stufe für regulierte Versorger und Verteidigung (Zwei-Chip-Architektur):</b> Kombiniert den EFR32MG24B-Funkchip mit einem separaten, nach Common Criteria zertifizierten Secure Element (NXP EdgeLock SE05x mit EAL6+ / AVA_VAN.5 oder Infineon OPTIGA TPM SLB 9672 mit EAL4+ / AVA_VAN.4 und Post-Quanten-XMSS-Firmware-Updates) für Ausschreibungen nach EnWG &sect; 5c(1) und für kritische Infrastrukturen.</li>
+            <li><b>Roadmap:</b> Ein fabless gefertigter UNITY-Kern auf einem einzigen Die, ausgerichtet auf Common-Criteria-Zusicherung und QPuF-Schlüsselableitung.</li>
+          </ul>
+          <p class="cite">Register zertifizierter Produkte im Common Criteria Portal · PSA Certified Level 3 (Silicon Labs Secure Vault, Series 2) · EnWG &sect; 5c(1)</p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">BESS · Gateway</span></div>
+      </article>
+
+    </section>
+
+    <section class="sec" id="sec-d">
+      <div class="sechead"><span class="ltr mono">D</span><h2>Physical AI, Teil 1: die dunkle Fabrik und die Versandlogistik</h2></div>
+      <p class="secnote">Vier Abschnitte über die Fabrik und den Weg hinaus: wie die Einheitsidentität heute gebunden wird, was UNITY an jeder Station ergänzt, was die Einheit unterwegs liest und warum ein gedruckter Code nicht reicht. Jeder Abschnitt steht für sich.</p>
+
+      <article class="block" id="PAI-01" data-lane="all solar bess">
+        <div class="bhead"><span class="bid mono">PAI-01</span><h3 class="btitle">Mannlose Linien binden ihre Daten noch immer über eine Datenbankzeile</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn Ihr Werk automatisiert ist und Sie Rückverfolgbarkeit für gelöst halten.</p>
+        <div class="bbody">
+          <p>Der öffentliche Maßstab für Fabrikautomatisierung in diesem Sektor ist die Lighthouse-Liste des Weltwirtschaftsforums. Der jeweils erste Lighthouse je Segment: CATL Ningde für Batterien (2021), LONGi Jiaxing für Module (Dezember 2023), Tongwei Meishan für Zellen (2025) und HiTHIUM Chongqing für Energiespeicherbatterien (Januar 2026). LONGi Jiaxing allein betreibt 784 Kameras über 20 Prozesse.</p>
+          <p>Das Identitätsmodell darunter hat sich nicht verändert. Auf einer Modullinie läuft die EL-Prüfung vor der Laminierung und der Flash-Test (IV-Kennlinie, Pmax) nach Rahmung und Anschlussdose. Auf einer Zelllinie markiert ein Laser beim Sortieren nach der Formierung einen Data-Matrix- oder QR-Code auf das Gehäuse. In beiden Fällen verknüpft das MES jede Messung mit dem gedruckten Code. Die Bindung liegt in einer Zeile in der Datenbank des Herstellers, und die Einheit trägt nur ein Symbol, das jeder kopieren kann.</p>
+          <p><b>Keine Lighthouse-Veröffentlichung und kein MES-Anbietermaterial, das wir geprüft haben, signiert Messungen einer Einheit mit einem in der Einheit gehaltenen Schlüssel.</b> Die für Batterien verkauften Secure Elements beantworten eine Frage: ob eine Batterie original ist. In den Quellen, die wir gelesen haben, signiert keines davon eine Messung.</p>
+          <p class="cite">CATL · <a href="https://en.prnasia.com/releases/apac/catl-s-sichuan-plant-selected-as-lighthouse-factory-by-world-economic-forum-378646.shtml">prnasia.com</a> · LONGi · <a href="https://solarquarter.com/2023/12/19/recognized-by-wef-as-global-lighthouse-factory-longi-leads-smart-and-sustainable-manufacturing-in-the-pv-industry/">solarquarter.com</a> · Tongwei · <a href="https://www.gramwzielone.pl/energia-sloneczna/20333977/zaklad-tongwei-solar-z-z-tytulem-lighthouse-factory-wef-przelom-dla-tnc-2-0">gramwzielone.pl</a> · HiTHIUM · <a href="https://technode.global/prnasia/hithium-recognized-as-the-worlds-first-lighthouse-factory-for-energy-storage-batteries/">technode.global</a> · Modullinie · <a href="https://www.bisol.com/post/do-you-know-the-steps-of-quality-production">bisol.com</a> · Zellmarkierung · <a href="https://www.pryormarking.com/?p=23690">pryormarking.com</a> · MES-Genealogie · <a href="https://kontron-ais.com/ressourcen/referenzen/fabeagle-mes-solarzellen-solarmodul-produktion-meyer-burger">kontron-ais.com</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS</span></div>
+      </article>
+
+      <article class="block" id="PAI-02" data-lane="all solar bess">
+        <div class="bhead"><span class="bid mono">PAI-02</span><h3 class="btitle">Was UNITY in der Fabrik ergänzt</h3></div>
+        <p class="usewhen">Für Werksleitung und Qualitätsingenieure.</p>
+        <div class="bbody">
+          <ul>
+            <li><b>Materialeingang.</b> Eingehende Chargen werden gelesen und gegen den Auftrag registriert, bevor sie die Linie erreichen.</li>
+            <li><b>Einheitsidentität an der Station gebunden.</b> Der Schlüssel des Chips wird auf einer Modullinie beim Layup oder an der Anschlussdose gegen die MES-Seriennummer registriert und bei BESS am End-of-Line-Test des Packs, bevor die erste Messung erfolgt.</li>
+            <li><b>Flash-Test und QS-Prüfung an die Einheit signiert.</b> Das Stationsergebnis (Pmax-Klasse, EL-Freigabe, End-of-Line-Test) wird signiert und an den eigenen Schlüssel der Einheit gebunden, sodass das Ergebnis mit der Einheit reist und nicht nur in der Datenbank des Herstellers liegt.</li>
+            <li><b>Fertigwaren und Verfolgung der Produktionscharge.</b> Der signierte Datensatz enthält Werk und Charge. Der Batteriepass weist den CO2-Fußabdruck je Batteriemodell und je Produktionswerk aus, sodass sich Einheitsdatensatz und Werksdatensatz in einer Signatur treffen.</li>
+            <li><b>Lesbar per Telefon, Tor und Gabelstapler.</b> Bluetooth plus RFID, sodass der Datensatz durch den Karton gelesen wird, ohne ihn zu öffnen.</li>
+          </ul>
+          <p>Zellen behalten ihre lasermarkierte Data Matrix als Zellebene. Ein Chip je Zelle ist bei Zellkosten nicht realistisch; der UNITY-Chip signiert das Zellmanifest auf Pack-Ebene.</p>
+          <p>Eine Grenze, klar benannt: UNITY fixiert den Datensatz, den ein Flasher erzeugt hat. Der Chip beweist nicht, dass der Flasher kalibriert war, deshalb koppeln wir ihn mit einer signierten Kalibrierreferenz je Flasher. Diese Kopplung ist dafür ausgelegt, direkt an der Flash-Test-Station für Module zu sitzen und Geräteidentität, kalibrierungssignierten Flash-Datensatz und EU-DPP-Anker in einem einzigen Fertigungsdurchgang zu erzeugen.</p>
+          <p class="cite">Zellmarkierung nach der Formierung · <a href="https://www.pryormarking.com/?p=23690">pryormarking.com</a> · Batteriepass und CO2-Fußabdruck, VO (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">eur-lex.europa.eu/eli/reg/2023/1542/oj</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS</span></div>
+      </article>
+
+      <article class="block" id="PAI-03" data-lane="all solar bess">
+        <div class="bhead"><span class="bid mono">PAI-03</span><h3 class="btitle">Versand und Lager: was die Einheit liest und was der Pass verlangt</h3></div>
+        <p class="usewhen">Für Logistik, Wareneingang und alle, die den Pass aufbauen.</p>
+        <div class="bbody">
+          <p>Im Lager lesen feste Portale und an Gabelstaplern montierte Lesegeräte Paletten in großer Zahl, Staplerleser mit bis zu 12 m Reichweite. Im Freien sind Drohnenleser für Außenlager kommerziell verfügbar; sie lesen typischerweise 2 bis 8 m unterhalb des Fluggeräts bei Flügen von 20 bis 40 Minuten. Ein Anbieter von Lesegeräten empfiehlt Drohnen für Außenlager und Staplerleser für die kontinuierliche Inventur in Hallen.</p>
+          <p>Der EU-Batteriepass gilt ab dem 18. Februar 2027 für Industriebatterien über 2 kWh sowie für Batterien von Elektrofahrzeugen und leichten Verkehrsmitteln, und der Pass ist über einen QR-Code erreichbar, der mit einer eindeutigen Kennung verknüpft ist (Art. 77(3)). EN 18220:2026 zu Datenträgern, als harmonisierte Norm veröffentlicht durch den Durchführungsbeschluss (EU) 2026/1736 (in Kraft seit 15. Juli 2026), akzeptiert QR-Code, Data Matrix, NFC, HF-RFID und RAIN-UHF-RFID als Datenträger.</p>
+          <p><b>Kein veröffentlichter Pass-Text verlangt, dass der Datenträger signiert ist.</b> Die Begleitnorm zu Datenauthentifizierung und Integrität, EN 18246, war Mitte 2026 noch im Genehmigungsverfahren. Ein Datenträger sagt einem Lesegerät, wo der Datensatz liegt. Er beweist nicht, dass das Pack in der Hand das Pack ist, das der Datensatz beschreibt.</p>
+          <p>UNITY bringt Bluetooth plus RFID auf die Einheit, sodass eine signierte Identität am Portal, vom Gabelstapler, von der Drohne über dem Außenlager und vom Telefon im Wareneingang gelesen wird. Der QR-Code bleibt. UNITY liefert den Nachweis dahinter.</p>
+          <p class="cite">Durchführungsbeschluss (EU) 2026/1736 · <a href="https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj/eng">eur-lex.europa.eu/eli/dec_impl/2026/1736/oj</a> · Stand EN 18220 und EN 18246 · <a href="https://www.cencenelec.eu/media/CEN-CENELEC/Events/Webinars/2026/20260625_cen-cenelec-webinar-on-dpp-final_rev20260625.pdf">cencenelec.eu</a> · Art. 77, VO (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">eur-lex.europa.eu</a> · Staplerlesung · <a href="https://www.dronescan.co/rfid">dronescan.co</a> · Drohnenlesung · <a href="https://rfid.me/readers/drone-reader/">rfid.me</a> · Außenlager und Halle · <a href="https://www.simplyrfid.com/faq/drone-rfid-inventory-system-id-001/">simplyrfid.com</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS</span></div>
+      </article>
+
+      <article class="block" id="PAI-04" data-lane="all solar bess">
+        <div class="bhead"><span class="bid mono">PAI-04</span><h3 class="btitle">Ein QR-Code reicht nicht</h3></div>
+        <p class="usewhen">Lesen Sie das, wenn jemand sagt, das Etikett erledige das bereits.</p>
+        <div class="bbody">
+          <p>Ein QR-Code verweist auf einen Datensatz. Kopieren Sie das Etikett, und die Kopie verweist auf denselben Datensatz.</p>
+          <p>Ein ins Glas laminiertes RFID-Tag ist ein QR-Code, den man nicht sieht. Indien verlangt ein solches Tag im Modullaminat für Module aus MNRE-Programmen seit dem 1. April 2013, und die aktuellen Leitlinien von PM Surya Ghar verlangen weiterhin „a RF identification tag laminated inside the glass“. Das Tag enthält den Fabrikdatensatz: Hersteller, Datumsangaben, Herkunft, I-V-Daten und Seriennummer. Es wird einmal beschrieben, kein Text, den wir gefunden haben, verlangt eine Signatur, und es hat keinen Sensor. Wer ein Schreibgerät hat, kann plausible Werte schreiben.</p>
+          <p>Die Kosten eines Etiketts, das nicht an die Messung gebunden ist, sind in den Daten sichtbar. Das Fraunhofer ISE CalLab stellte fest, dass kristalline Module 2023 im Mittel 2,2 % unter ihrer Nennleistung lagen, gegenüber unter 1 % in den Jahren 2012 bis 2016. Module werden in 5-W-Klassen sortiert, und rund 2 % genügen, um ein Modul eine Klasse höher zu stufen. In einem Fall von 2016 bestellte ein Händler 250-W-Module und erhielt 240-W-Module mit ausgetauschten 250-W-Typenschildern.</p>
+          <p><b>UNITY signiert das Flash-Ergebnis am Flasher mit dem eigenen Schlüssel der Einheit.</b> Ein Umetikettieren oder eine Klassenverschiebung zeigt sich dann im Wareneingang, gelesen durch den Karton.</p>
+          <p class="cite">PM-Surya-Ghar-Leitlinien, Annexure 3, 1.11 · <a href="https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2025/07/202507081690964295.pdf">MNRE PDF</a> · MNRE-Regel 2013 · <a href="https://iitk.ac.in/new/hindi/data/tender/file/EESSKI2015-2016001.pdf">iitk.ac.in</a> · Fraunhofer ISE CalLab, 5. November 2024 · <a href="http://www.pv-magazine.com/2024/11/05/module-power-output-distortion-on-rise/">pv-magazine.com</a> · Umetikettierungsfall · <a href="http://www.pv-magazine.com/2016/06/10/relabeled-modules-cause-headache-for-distributor_100024902/">pv-magazine.com</a> · Risiko beim Beschreiben von Tags · <a href="https://sinovoltaics.com/monitoring/rfid-chip-in-solar-modules-efficient-tagging-and-performance-tracking/">sinovoltaics.com</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS</span></div>
+      </article>
+    </section>
+
+    <section class="sec" id="sec-e">
+      <div class="sechead"><span class="ltr mono">E</span><h2>Physical AI, Teil 2: Montage im Feld, Wartung und Außerbetriebnahme</h2></div>
+      <p class="secnote">Drei Abschnitte über das Leben einer Einheit nach der Fabrik: wer sie platziert, wer sie wiederfindet und wer sie zerlegt. Jeder Abschnitt steht für sich.</p>
+
+      <article class="block" id="PAI-05" data-lane="all solar">
+        <div class="bhead"><span class="bid mono">PAI-05</span><h3 class="btitle">Roboter setzen das Modul. Niemand hält fest, welches Modul.</h3></div>
+        <p class="usewhen">Für EPCs, Robotikunternehmen und Anlageneigentümer.</p>
+        <div class="bbody">
+          <p>Roboter zur Modulmontage arbeiten inzwischen im Gigawatt-Maßstab:</p>
+          <ul>
+            <li><b>Gritt Robotics</b>, mit Burns &amp; McDonnell beim 346-MW-Projekt Gibson City in Illinois. Ein Team von acht Personen setzt 3.000 bis 4.000 Module pro Tag, gegenüber rund 800 von Hand. Gritt führt Prüfprotokolle und einen Audit-Trail als Produktfunktion.</li>
+            <li><b>Terabase Terafab</b>, eine Feldfabrik auf der Baustelle. V2 ergänzt eine Inline-Qualitätsprüfung der Module. Eine Linie installiert im Dauerbetrieb mehr als 20 MW pro Woche, und die Unternehmensseite nennt über 100 MW installiert.</li>
+            <li><b>AES Maximo</b>, über 100 MW installiert in Bellefield, mit mehr als einem Modul pro Minute.</li>
+            <li><b>Goldbeck Solar HeliomatiX</b>, ein Montage-Hub, der jedes Modul prüft und seine Seriennummer scannt.</li>
+            <li><b>TrinaTracker Buildex</b>, bis zu 90 Module pro Stunde.</li>
+            <li><b>Cosmic Robotics</b>, ein Modul alle 30 bis 40 Sekunden, und <b>Planted</b>, das digitale Zwillinge mit robotergebauter Unterkonstruktion verbindet.</li>
+          </ul>
+          <p>Keiner von ihnen veröffentlicht einen Platzierungsdatensatz, der eine nachgewiesene Modulidentität an eine Position bindet. Die Verknüpfung von Seriennummer und Position entsteht noch immer nachträglich, durch Menschen: Bei einem Projekt mit über 300 MW scannten Teams von Rosendin fast 1 Million Modulseriennummern per Barcode, Reihe für Reihe.</p>
+          <p><b>Mit UNITY liest der Roboter den Chip beim Greifen, und der Platzierungsdatensatz trägt eine signierte Modulidentität und ihre Position.</b> Die Feinortung kommt von Bluetooth-Channel-Sounding-Ankern in den Anschlussdosen, dem Ankerraster, das bereits auf <a href="https://agri.sunified.ai/#positioning">agri.sunified.ai</a> für Standorte beschrieben ist, an denen die Satellitenortung unter den Modulen nachlässt.</p>
+          <p class="cite">Gibson City · <a href="https://www.renewableenergyworld.com/solar/utility-scale/are-ai-powered-robots-the-future-of-solar-construction/">renewableenergyworld.com</a> · Teamleistung · <a href="https://thenextweb.com/news/gritt-32m-physical-ai-construction-solar">thenextweb.com</a> · Prüfprotokolle · <a href="https://www.gritt.ai">gritt.ai</a> · Terafab · <a href="https://www.terabase.energy/products-services/construction/terafab">terabase.energy</a> · <a href="https://www.terabase.energy/resources/terabase-energys-next-generation-terafab-completes-field-testing-ready-for-deployment">20 MW pro Woche</a> · Maximo · <a href="https://www.solarpowerworldonline.com/2026/03/robots-install-100-mw-of-solar-panels-on-1-gw-aes-project/">solarpowerworldonline.com</a> · HeliomatiX · <a href="https://www.pv-magazine.com/2026/06/30/goldbeck-solar-offers-3-step-solution-for-automated-construction-of-utility-scale-pv-plants/">pv-magazine.com</a> · Buildex · <a href="https://www.pv-magazine.com/2026/09/30/trinatracker-launches-solar-panel-installation-and-cleaning-robots/">pv-magazine.com</a> · Cosmic · <a href="https://techcrunch.com/2025/04/16/cosmic-robotics-is-building-robots-to-speed-solar-power-deployments-for-data-centers">techcrunch.com</a> · Planted · <a href="https://pv-magazine-usa.com/2026/09/22/planted-raises-31-8-million-for-robot-built-solar-deployment/">pv-magazine-usa.com</a> · Rosendin · <a href="https://www.nacleanenergy.com/rosendin-electric-uses-raptor-maps-software-to-capture-nearly-1-million-module-serial-numbers">nacleanenergy.com</a> · <a href="https://raptormaps.com/solar-tech-docs/how-to-scan-solar-pv-module-serial-numbers">raptormaps.com</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar</span></div>
+      </article>
+
+      <article class="block" id="PAI-06" data-lane="all solar bess">
+        <div class="bhead"><span class="bid mono">PAI-06</span><h3 class="btitle">Wartung im Feld: Fehler werden nach Position gefunden, nicht nach nachgewiesener Seriennummer</h3></div>
+        <p class="usewhen">Für O&amp;M-Dienstleister, Garantieteams und Versicherer.</p>
+        <div class="bbody">
+          <p>Reinigungsroboter und Inspektionsdrohnen sind kommerziell verfügbar. TrinaTracker brachte im September 2026 neben Buildex Aurora auf den Markt, einen unbeaufsichtigt arbeitenden Reinigungsroboter. Drohnenthermografie ortet einen Fehler „bis auf Modulebene“, also nach Position im Feld. Diese Position in eine Seriennummer zu übersetzen, ist ein separater Abgleich mit dem Bestandsplan oder dem Barcode-Scan bei der Montage. Keine Quelle zu Wartungsrobotern oder Drohnen, die wir gefunden haben, liest die Identität des Moduls im Feld.</p>
+          <p>Garantienachweise beruhen auf Bildstandards: Aufnahme mit 3 cm pro Pixel und wiederholte Inspektionen, um zu zeigen, wann ein Defekt begann und ob die Ursache in der Fertigung oder der Montage liegt. Nichts davon beweist, dass das abgebildete Modul die Seriennummer aus dem Garantiefall trägt.</p>
+          <p><b>Mit UNITY antwortet das Modul auf eine Bluetooth-Abfrage mit seiner signierten Identität und seinen eigenen signierten Messwerten.</b> Drohne oder Roboter binden die Beobachtung im Moment der Aufnahme an die Einheit, und der Garantiefall trägt den eigenen Datensatz des Moduls. Ein BESS-Rack antwortet genauso.</p>
+          <p class="cite">Aurora und Buildex · <a href="https://www.pv-magazine.com/2026/09/30/trinatracker-launches-solar-panel-installation-and-cleaning-robots/">pv-magazine.com</a> · Thermografie und Garantienachweis · <a href="https://raptormaps.com/blog-posts/how-drones-can-be-used-to-support-solar-inspections-for-warranties">raptormaps.com</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">Solar · BESS</span></div>
+      </article>
+
+      <article class="block" id="PAI-07" data-lane="all bess solar">
+        <div class="bhead"><span class="bid mono">PAI-07</span><h3 class="btitle">Außerbetriebnahme und Demontage: Der Pass verlangt Daten je Einheit</h3></div>
+        <p class="usewhen">Für Recycler, Second-Life-Betreiber und Pack-Konstrukteure.</p>
+        <div class="bbody">
+          <p>Die Batterieverordnung legt bereits fest, welche Daten ein Recycler und ein Second-Life-Käufer erhalten:</p>
+          <ul>
+            <li><b>Anhang XIII, Demontageinformationen</b> je Batteriemodell: Explosionszeichnungen, Demontageabfolgen, Art und Anzahl der zu lösenden Befestigungstechniken und die benötigten Werkzeuge.</li>
+            <li><b>Anhang XIII, je einzelner Batterie:</b> Gesundheitszustand und Status als Original, umgenutzt, wiederverwendet, wiederaufgearbeitet oder Abfall.</li>
+            <li><b>Art. 14:</b> seit dem 18. August 2024 Lesezugriff auf den Gesundheitszustand im BMS für Käufer und unabhängige Akteure.</li>
+            <li><b>Art. 77(7):</b> Eine umgenutzte Batterie erhält einen neuen Pass, der mit dem Pass des Originals verknüpft ist.</li>
+          </ul>
+          <p>Maschinenlesbare Demontagedaten je Einheit zählen, weil Roboter noch immer schwer erkennen, was vor ihnen liegt. Die Plattform RAPID (University of Colorado, März 2026) entfernte Deckelschrauben an EV-Packs in Originalgröße mit 97 % Erfolg bei angelernten Posen und 57 % mit One-Shot-Vision.</p>
+          <p>Das Lebensende von Photovoltaik hängt noch immer an einem gedruckten Seriennummernetikett, sofern es lesbar ist. Die freiwillige PV-Pass-Empfehlung der European Solar PV Industry Alliance nennt einen QR-Code als Datenträger.</p>
+          <p><b>Ein Pack oder Modul, das seine eigene signierte Identität meldet, sagt der Demontagezelle vor dem ersten Schnitt, welchen Demontagedatensatz sie abrufen muss.</b> Derselbe Schlüssel trägt die signierte Nutzungshistorie zum Second-Life-Käufer und verknüpft den neuen Pass mit dem ursprünglichen.</p>
+          <p class="cite">Anhang XIII, Art. 14, Art. 77(7), VO (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542">eur-lex.europa.eu</a> · RAPID · <a href="https://arxiv.org/abs/2603.18520">arxiv.org/abs/2603.18520</a> · ESIA-PV-Pass · <a href="https://solaralliance.eu/wp-content/uploads/2024/11/ESIA-PV-Passport-II.pdf">solaralliance.eu</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Text kopieren</button><span class="lanes">BESS · Solar</span></div>
+      </article>
+    </section>
+
+  </main>
+</div></div>
+
+<section class="cta"><div class="wrap">
+  <h2>Dreißig Minuten, um zu prüfen, ob es passt.</h2>
+  <p>Wir suchen Hersteller in drei Bereichen: Modulfertigung, Montage von Batterie- und BESS-Packs sowie Energie-Gateways für Industrie und Haushalt. Wenn sich in den nächsten zwölf Monaten eine Platinenrevision öffnet, ist das das Gespräch, das sich lohnt.</p>
+  <p>Ein 30-minütiges Zoom-Gespräch deckt beides ab, die Passungsprüfung und den technischen Durchgang: Silizium, Datenpfad, Integration und wo Ihr Stücklistenfenster liegt.</p>
+  <button class="btn" data-cal="https://calendly.com/lgv/30-zoom-call?hide_gdpr_banner=1&background_color=003E52&text_color=FCF8EA&primary_color=FFAA00"
+    data-cal-title="30-minütiges Zoom-Gespräch buchen"
+    data-cal-note="Video und Bildschirmfreigabe, in LGs eigenem Raum. Für den technischen Durchgang: Silizium, Datenpfad, Integration und das Fenster der Platinenrevision.">
+    <svg class="ic btn-ic"><use href="#i-video"></use></svg>30-Minuten-Gespräch mit LGV</button>
+  <p class="cta-alt">Brauchen Sie zuerst Nachweise für die Beschaffung? <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20Supplier%20Assurance%20Pack">OEM Supplier Assurance Pack anfordern</a> (Abgrenzung nach IEC 62443-4-2 &middot; Zusammenfassung PSA L3 / Keysight-Riscure &middot; PSIRT nach CRA Art. 14) &middot; oder schreiben Sie an <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20enquiry">LG@sunified.com</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  Sunified Group B.V. · Joan Muyskenweg 22, 1096 CJ Amsterdam, Niederlande · KvK 82922713<br>
+  <a href="https://sunified.com">sunified.com</a> · <a href="mailto:LG@sunified.com">LG@sunified.com</a> · +31 6 2844 6906<br>
+  Regulatorische Aussagen am 29. November 2026 anhand der zitierten Primärquellen geprüft. Vor erneuter Verwendung nach einem delegierten Rechtsakt der Kommission oder einer Omnibus-Änderung erneut prüfen. Dies ist keine Rechtsberatung.
+</div></footer>
+
+<script>
+(function(){
+  var toc = document.getElementById('toc');
+  var groups = [
+    {sel:'#sec-a', label:'A · Regulierung'},
+    {sel:'#sec-b', label:'B · Zusammenarbeit'},
+    {sel:'#sec-c', label:'C · Produkt'},
+    {sel:'#sec-d', label:'D · Fabrik'},
+    {sel:'#sec-e', label:'E · Feld'}
+  ];
+  groups.forEach(function(g){
+    var head = document.createElement('li');
+    head.className = 'grp';
+    head.textContent = g.label;
+    toc.appendChild(head);
+    document.querySelectorAll(g.sel + ' .block').forEach(function(b){
+      var li = document.createElement('li');
+      li.setAttribute('data-lane', b.getAttribute('data-lane'));
+      var a = document.createElement('a');
+      a.href = '#' + b.id;
+      var id = document.createElement('span');
+      id.className = 'id mono';
+      id.textContent = b.id;
+      var t = document.createElement('span');
+      t.textContent = b.querySelector('.btitle').textContent;
+      a.appendChild(id); a.appendChild(t);
+      li.appendChild(a);
+      toc.appendChild(li);
+    });
+  });
+
+  // lane tags on each block, rebuilt with icons from data-lane
+  var LANE_DEFS = [['solar','i-solar','Solar'],['bess','i-batt','BESS'],['gateway','i-gate','Gateway']];
+  document.querySelectorAll('.block').forEach(function(b){
+    var el = b.querySelector('.lanes');
+    if (!el) return;
+    var lanes = (b.getAttribute('data-lane') || '').split(/\s+/);
+    var html = LANE_DEFS.filter(function(d){ return lanes.indexOf(d[0]) > -1; }).map(function(d){
+      var cls = d[1] === 'i-batt' ? 'ic ic-batt' : 'ic';
+      return '<span class="k"><svg class="' + cls + '"><use href="#' + d[1] + '"></use></svg>' + d[2] + '</span>';
+    }).join('');
+    if (html) { el.innerHTML = html; }
+  });
+
+  // live countdown to the next gate, plus days-away under each stop
+  var CD = [
+    ['2026-09-11T00:00:00Z','CRA-Meldepflicht Art. 14'],
+    ['2027-02-18T00:00:00Z','EU-Batteriepass'],
+    ['2027-08-18T00:00:00Z','Batterie-Sorgfaltspflichten'],
+    ['2027-12-11T00:00:00Z','CRA vollständig anwendbar'],
+    ['2028-01-01T00:00:00Z','CBAM nachgelagert']
+  ];
+  var stops = document.querySelectorAll('.stop');
+  var live = document.getElementById('cdlive');
+  var liveN = null, liveB = null;
+  function pad(n,w){ var s=String(Math.max(0,n)); while(s.length<w){s='0'+s;} return s; }
+  function tickClock(){
+    var now = Date.now(), next = null;
+    CD.forEach(function(c, i){
+      var ms = new Date(c[0]).getTime() - now;
+      var st = stops[i];
+      if (st) {
+        var a = st.querySelector('.away');
+        if (!a) { a = document.createElement('div'); a.className = 'away mono'; st.appendChild(a); }
+        var at = ms <= 0 ? 'jetzt in Kraft' : Math.floor(ms/86400000) + ' Tage';
+        if (a.textContent !== at) { a.textContent = at; }
+      }
+      if (ms > 0 && next === null) { next = {name:c[1], ms:ms}; }
+    });
+    if (!live) { return; }
+    if (!next) { liveN = liveB = null; live.textContent = 'alle Fristen in Kraft'; return; }
+    var s = Math.floor(next.ms/1000);
+    if (!liveB) {
+      live.innerHTML = '<span class="dot"></span><span></span><b></b>';
+      liveN = live.children[1]; liveB = live.children[2];
+    }
+    var nt = next.name + ' in ';
+    if (liveN.textContent !== nt) { liveN.textContent = nt; }
+    liveB.textContent = Math.floor(s/86400) + 'd ' + pad(Math.floor(s/3600)%24,2) + 'h ' +
+      pad(Math.floor(s/60)%60,2) + 'm ' + pad(s%60,2) + 's';
+  }
+  tickClock();
+  setInterval(function(){ if (!document.hidden) { tickClock(); } }, 1000);
+
+  // split booking panel: both buttons book a 30-minute call
+  var panel = document.getElementById('bookPanel');
+  var openBtn = document.getElementById('bookOpen');
+  var closeBtn = document.getElementById('bookClose');
+  var bodyEl = document.getElementById('bookBody');
+  var titleEl = panel ? panel.querySelector('.ph h2') : null;
+  var noteEl = panel ? panel.querySelector('.ph p') : null;
+  var scriptAdded = false, currentUrl = null;
+
+  function paint(url){
+    if (currentUrl === url) { return; }
+    currentUrl = url;
+    bodyEl.innerHTML = '';
+    if (window.Calendly && window.Calendly.initInlineWidget) {
+      window.Calendly.initInlineWidget({url: url, parentElement: bodyEl});
+      return;
+    }
+    bodyEl.innerHTML = '<div class="calendly-inline-widget" data-url="' + url + '"></div>';
+    if (!scriptAdded) {
+      scriptAdded = true;
+      var sc = document.createElement('script');
+      sc.src = 'https://assets.calendly.com/assets/external/widget.js';
+      sc.async = true;
+      document.body.appendChild(sc);
+    }
+  }
+
+  function openPanel(trigger){
+    var url = trigger.getAttribute('data-cal');
+    if (titleEl) { titleEl.textContent = trigger.getAttribute('data-cal-title') || 'Gespräch buchen'; }
+    if (noteEl) { noteEl.innerHTML = trigger.getAttribute('data-cal-note') || ''; }
+    paint(url);
+    document.body.classList.add('split');
+    panel.setAttribute('aria-hidden','false');
+    if (openBtn) { openBtn.setAttribute('aria-expanded','true'); }
+    if (window.plausible) {
+      window.plausible('Book call opened', {props:{kind:'30min'}});
+    }
+  }
+  function closePanel(){
+    document.body.classList.remove('split');
+    panel.setAttribute('aria-hidden','true');
+    if (openBtn) { openBtn.setAttribute('aria-expanded','false'); }
+  }
+
+  document.querySelectorAll('[data-cal]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var same = document.body.classList.contains('split') && currentUrl === b.getAttribute('data-cal');
+      if (same) { closePanel(); } else { openPanel(b); }
+    });
+  });
+  if (closeBtn) { closeBtn.addEventListener('click', closePanel); }
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && document.body.classList.contains('split')) { closePanel(); }
+  });
+
+  var buttons = document.querySelectorAll('#filters button');
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var lane = btn.getAttribute('data-lane');
+      buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b === btn)); });
+      document.querySelectorAll('.block, .toc li[data-lane]').forEach(function(el){
+        var lanes = (el.getAttribute('data-lane') || '').split(/\s+/);
+        el.classList.toggle('hidden', lane !== 'all' && lanes.indexOf(lane) === -1);
+      });
+      if (window.plausible) { window.plausible('Lane filter', {props:{lane:lane}}); }
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var block = btn.closest('.block');
+      var title = block.querySelector('.btitle').textContent.trim();
+      var parts = [];
+      block.querySelectorAll('.bbody p, .bbody li').forEach(function(n){
+        var txt = n.textContent.replace(/\s+/g,' ').trim();
+        if (txt) parts.push(n.tagName === 'LI' ? '• ' + txt : txt);
+      });
+      var text = title + '\n\n' + parts.join('\n\n') + '\n\nQuelle: https://oem.sunified.ai/de/#' + block.id;
+      var done = function(){
+        btn.textContent = 'Kopiert';
+        btn.classList.add('done');
+        if (window.plausible) { window.plausible('Copy block', {props:{block:block.id}}); }
+        setTimeout(function(){ btn.textContent = 'Text kopieren'; btn.classList.remove('done'); }, 1600);
+      };
+      try {
+        navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
+      } catch (e) { fallback(text, done); }
+    });
+  });
+
+  function fallback(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+})();
+</script>
+</body></html>

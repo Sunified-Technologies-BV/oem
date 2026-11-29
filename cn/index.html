@@ -20,6 +20,7 @@
 <link rel="alternate" hreflang="en" href="https://oem.sunified.ai/">
 <link rel="alternate" hreflang="zh-Hans" href="https://oem.sunified.ai/cn/">
 <link rel="alternate" hreflang="ko" href="https://oem.sunified.ai/kr/">
+<link rel="alternate" hreflang="de" href="https://oem.sunified.ai/de/">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -339,8 +340,8 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
 
 <header><div class="wrap hd">
   <a href="https://sunified.com" class="wm" aria-label="Sunified home, sunified.com"><img src="/sunified-wordmark.png" alt="Sunified" width="1290" height="155"></a>
-  <span class="hd-right"><span class="langsw"><a href="/">EN</a><a href="/cn/" aria-current="true">中文</a><a href="/kr/">한국어</a></span>
-    <span class="tag mono">OEM 简报 · 2026 年 10 月</span>
+  <span class="hd-right"><span class="langsw"><a href="/">EN</a><a href="/cn/" aria-current="true">中文</a><a href="/kr/">한국어</a><a href="/de/">Deutsch</a></span>
+    <span class="tag mono">OEM 简报 · 2026 年 11 月</span>
     <button class="cta-call" id="bookOpen" aria-expanded="false" aria-controls="bookPanel"
       data-cal="https://calendly.com/lgv/30-zoom-call?hide_gdpr_banner=1&background_color=003E52&text_color=FCF8EA&primary_color=FFAA00"
       data-cal-title="预约 30 分钟通话"
@@ -425,7 +426,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
 
     <section class="sec" id="sec-a">
       <div class="sechead"><span class="ltr mono">A</span><h2>监管层面的论据</h2></div>
-      <p class="secnote">九个章节，各自独立成篇。读一节，或读完九节，彼此不存在依赖关系。每项主张都标注了对应法规，您无需询问我们即可自行核实。</p>
+      <p class="secnote">十一个章节，各自独立成篇。读一节，或读完十一节，彼此不存在依赖关系。每项主张都标注了对应法规，您无需询问我们即可自行核实。</p>
 
       <article class="block" id="EU-01" data-lane="all solar bess gateway">
         <div class="bhead"><span class="bid mono">EU-01</span><h3 class="btitle">NIS2：为什么您客户的客户开始追问</h3></div>
@@ -538,6 +539,28 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         <div class="bfoot"><button class="copy">复制文本</button><span class="lanes">BESS · 光伏</span></div>
       </article>
 
+      <article class="block" id="EU-10" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-10</span><h3 class="btitle">密码资产清单：NIS2 与 CRA 背后的审计要点</h3></div>
+        <p class="usewhen">当电力公司、保险公司或公告机构询问您的设备在二十年使用寿命内如何管理密钥时，请读这一节。</p>
+        <div class="bbody">
+          <p>NIS2 第 21(2)(h) 条要求制定有关使用密码技术的政策和程序。CRA 附件一要求产品保护数据的机密性和完整性，并在整个支持期内获得安全更新。在欧洲能源设备领域，<b>合规缺口已不在政策层面，而在密码资产清单</b>：使用寿命 15 至 25 年的资产仍以 RSA-2048 和 TLS 1.2 为基线出货，密钥以软件形式存放在闪存中，电站内部的 RS-485 / Modbus RTU 总线也未经认证，而 Secure SunSpec Modbus 明确将其留待未来版本处理。</p>
+          <p>监管机构和保险公司开始询问：OEM 能否说明从芯片到现场更新的每一把签名密钥，以及 20 年寿命的硬件能否经受后量子迁移。<i>纸面证明回答不了这项审计；在资产端以硬件为锚的密钥全生命周期管理才能回答。</i></p>
+          <p class="cite">NIS2 第 21(2)(h) 条，指令 (EU) 2022/2555 · <a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">eur-lex.europa.eu</a> · CRA 附件一，法规 (EU) 2024/2847 · <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj">eur-lex.europa.eu</a> · NIST FIPS 203、204、205 · SunSpec 网络安全认证 2024 版及 Secure SunSpec Modbus（2026 年 10 月）</p>
+        </div>
+        <div class="bfoot"><button class="copy">复制文本</button><span class="lanes">光伏 · BESS · 网关</span></div>
+      </article>
+
+      <article class="block" id="EU-11" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-11</span><h3 class="btitle">跨大西洋的镜像：美国 FCC 将外国生产的逆变器列入涵盖清单</h3></div>
+        <p class="usewhen">如果您的硬件同时销往欧洲和北美市场，请读这一节。</p>
+        <div class="bbody">
+          <p>欧洲并非孤例。<span class="flag">2026 年 7 月 28 日</span>，美国联邦通信委员会（FCC）将外国生产的电源逆变器列入其涵盖清单（Covered List），并于 2026 年 8 月 20 日将范围收窄为带有远程通信组件的并网型逆变器（UL 1741 公用电网互动型）。范围内的新型号将无法获得 FCC 设备授权，除非获得美国战争部或国土安全部授予的有条件批准（Conditional Approval）。申请方须披露所有权结构、物料清单、元器件及软件和固件的原产国，以及在美国建立制造能力的限时计划。申请截止日期为 2028 年 1 月 1 日。</p>
+          <p>对同时向欧洲和北美出货的亚洲光伏、BESS 和网关制造商而言，<i>出厂时签名的设备身份和元器件来源记录，既服务欧盟的证据要求，也支持美国审查所要求的供应链披露</i>。</p>
+          <p class="cite">FCC 公告 DA 26-786，2026 年 7 月 28 日 · <a href="https://docs.fcc.gov/public/attachments/DA-26-786A1.pdf">docs.fcc.gov</a> · FCC 公告 DA 26-870，2026 年 8 月 20 日 · <a href="https://docs.fcc.gov/public/attachments/DA-26-870A1.pdf">docs.fcc.gov</a> · SunSpec 联盟白皮书：FCC 对外国生产逆变器的有条件批准，2026 年 7 月 30 日 · <a href="https://sunspec.org/white-papers/">sunspec.org</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">复制文本</button><span class="lanes">光伏 · BESS · 网关</span></div>
+      </article>
+
       <div class="srcbar">
         <h3>一手法规原文，集中在此</h3>
         <ul>
@@ -604,7 +627,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         <div class="bhead"><span class="bid mono">UNI-02</span><h3 class="btitle">芯片与安全架构</h3></div>
         <p class="usewhen">面向硬件工程师或安全工程师。</p>
         <div class="bbody">
-          <p>UNITY 基于搭载 Secure Vault High 的 Silicon Labs EFR32MG24B，提供硬件信任根、安全密钥存储和安全启动。这是 CRA 合规声明所依据的基础，也是负有 NIS2 义务的集成商需要在供应商身上看到的保证。Silicon Labs Series 2 系列的 Secure Vault 获得 <b>PSA Certified 3 级</b>认证，是首个达到该级别的物联网安全方案，并由 Riscure 进行独立渗透测试。IEC 62443 一致性通过我们的集成合作伙伴实现。</p>
+          <p>UNITY 基于搭载 Secure Vault High 的 Silicon Labs EFR32MG24B，提供硬件信任根、安全密钥存储和安全启动。这是 CRA 合规声明所依据的基础，也是负有 NIS2 义务的集成商需要在供应商身上看到的保证。Silicon Labs Series 2 系列的 Secure Vault 获得 <b>PSA Certified 3 级</b>认证，是首个达到该级别的物联网安全方案，并由 Riscure（现为 Keysight Technologies 旗下）进行独立渗透测试。IEC 62443 一致性通过我们的集成合作伙伴实现。</p>
           <p>目前以选配板卡形式部署，并已规划向主板集成的路径。Sunified 是固件的作者，在 CRA 之下本身即为制造商，这意味着我们这一层的报告与漏洞处理义务由我们承担，而不落在 OEM 身上。</p>
         </div>
         <div class="bfoot"><button class="copy">复制文本</button><span class="lanes">BESS · Gateway</span></div>
@@ -646,6 +669,21 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         </div>
         <div class="bfoot"><button class="copy">复制文本</button><span class="lanes">适用全部产品线</span></div>
       </article>
+
+      <article class="block" id="UNI-06" data-lane="all bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-06</span><h3 class="btitle">两档芯片方案：今天的量产网状网络，以及采购要求时的通用准则保证</h3></div>
+        <p class="usewhen">当德国 EnWG 第 5c(1) 条、比利时 CyFun Essential 或国防微电网招标要求通用准则（Common Criteria）AVA_VAN.4 及以上等级时，请读这一节。</p>
+        <div class="bbody">
+          <p>目前没有任何一款商用无线 SoC 同时具备 Wirepas Massive 网状网络支持和通用准则证书（通用准则门户上，Silicon Labs 和 Nordic 的 Wirepas 支持器件中获认证的数量为零）。Sunified 直接面对这一点，而不是回避：</p>
+          <ul>
+            <li><b>量产档（现已出货）：</b>搭载 Secure Vault High 的 Silicon Labs EFR32MG24B（<b>PSA Certified 3 级</b>，AVA_VAN.3），面向大批量光伏组件、BESS 电池包和标准商用网关。</li>
+            <li><b>受监管电力与国防档（双芯片架构）：</b>EFR32MG24B 无线芯片配一枚独立的、获通用准则认证的安全元件（NXP EdgeLock SE05x，EAL6+ / AVA_VAN.5；或 Infineon OPTIGA TPM SLB 9672，EAL4+ / AVA_VAN.4，支持后量子 XMSS 固件更新），用于 EnWG 第 5c(1) 条及关键基础设施招标。</li>
+            <li><b>路线图：</b>单芯片无晶圆厂 UNITY 内核，目标是通用准则保证和 QPuF 密钥派生。</li>
+          </ul>
+          <p class="cite">通用准则门户认证产品登记 · PSA Certified 3 级（Silicon Labs Secure Vault，Series 2）· 德国 EnWG 第 5c(1) 条</p>
+        </div>
+        <div class="bfoot"><button class="copy">复制文本</button><span class="lanes">BESS · 网关</span></div>
+      </article>
     </section>
 
     <section class="sec" id="sec-d">
@@ -676,7 +714,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
             <li><b>手机、闸口和叉车均可读取。</b>蓝牙加 RFID，隔着包装箱即可读取记录，无需开箱。</li>
           </ul>
           <p>电芯仍以激光打印的 Data Matrix 作为电芯层标识。按电芯成本，每颗电芯配一颗芯片并不现实；UNITY 芯片在电池包层面为电芯清单签名。</p>
-          <p>有一个限制，我们直接说明：UNITY 固定的是测试机产生的那份记录。芯片不能证明测试机经过校准，因此我们为每台测试机配一份经过签名的校准参考记录。</p>
+          <p>有一个限制，我们直接说明：UNITY 固定的是测试机产生的那份记录。芯片不能证明测试机经过校准，因此我们为每台测试机配一份经过签名的校准参考记录。这一组合设计为直接部署在组件闪测工位，在同一道工厂工序中生成设备身份、经校准签名的闪测记录和欧盟 DPP 锚点。</p>
           <p class="cite">化成后电芯打码 · <a href="https://www.pryormarking.com/?p=23690">pryormarking.com</a> · 电池护照与碳足迹，法规 (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">eur-lex.europa.eu/eli/reg/2023/1542/oj</a></p>
         </div>
         <div class="bfoot"><button class="copy">复制文本</button><span class="lanes">光伏 · 储能</span></div>
@@ -776,13 +814,13 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
     data-cal-title="预约 30 分钟 Zoom"
     data-cal-note="视频与屏幕共享，在 LG 的专属会议室。用于技术走查：芯片、数据路径、集成方式，以及板卡改版窗口。">
     <svg class="ic btn-ic"><use href="#i-video"></use></svg>与 LGV 进行 30 分钟 Zoom 通话</button>
-  <p class="cta-alt">更习惯先用邮件沟通？<a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20enquiry">LG@sunified.com</a> · 通过 Calendly.com/lgv 预约</p>
+  <p class="cta-alt">需要先看采购证明材料？<a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20Supplier%20Assurance%20Pack">索取 OEM 供应商保证资料包</a>（IEC 62443-4-2 边界 · PSA L3 / Keysight-Riscure 摘要 · CRA 第 14 条 PSIRT）· 或发邮件至 <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20enquiry">LG@sunified.com</a></p>
 </div></section>
 
 <footer><div class="wrap">
   Sunified Group B.V. · Joan Muyskenweg 22, 1096 CJ Amsterdam, Netherlands · 荷兰商会注册号 KvK 82922713<br>
   <a href="https://sunified.com">sunified.com</a> · <a href="mailto:LG@sunified.com">LG@sunified.com</a> · +31 6 2844 6906<br>
-  监管立场已于 2026 年 10 月 24 日对照所引一手法规核实。在欧盟委员会出台授权法案或综合修正案之后，重新使用前请再次核对。本页内容不构成法律意见。
+  监管立场已于 2026 年 11 月 29 日对照所引一手法规核实。在欧盟委员会出台授权法案或综合修正案之后，重新使用前请再次核对。本页内容不构成法律意见。
 </div></footer>
 
 <script>

@@ -20,6 +20,7 @@
 <link rel="alternate" hreflang="en" href="https://oem.sunified.ai/">
 <link rel="alternate" hreflang="zh-Hans" href="https://oem.sunified.ai/cn/">
 <link rel="alternate" hreflang="ko" href="https://oem.sunified.ai/kr/">
+<link rel="alternate" hreflang="de" href="https://oem.sunified.ai/de/">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -339,8 +340,8 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
 
 <header><div class="wrap hd">
   <a href="https://sunified.com" class="wm" aria-label="Sunified home, sunified.com"><img src="/sunified-wordmark.png" alt="Sunified" width="1290" height="155"></a>
-  <span class="hd-right"><span class="langsw"><a href="/">EN</a><a href="/cn/">中文</a><a href="/kr/" aria-current="true">한국어</a></span>
-    <span class="tag mono">OEM 브리핑 · 2026년 10월</span>
+  <span class="hd-right"><span class="langsw"><a href="/">EN</a><a href="/cn/">中文</a><a href="/kr/" aria-current="true">한국어</a><a href="/de/">Deutsch</a></span>
+    <span class="tag mono">OEM 브리핑 · 2026년 11월</span>
     <button class="cta-call" id="bookOpen" aria-expanded="false" aria-controls="bookPanel"
       data-cal="https://calendly.com/lgv/30-zoom-call?hide_gdpr_banner=1&background_color=003E52&text_color=FCF8EA&primary_color=FFAA00"
       data-cal-title="30분 통화 예약"
@@ -425,7 +426,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
 
     <section class="sec" id="sec-a">
       <div class="sechead"><span class="ltr mono">A</span><h2>규제 측면의 논거</h2></div>
-      <p class="secnote">아홉 개 절이며 각각 독립적으로 완결됩니다. 한 절만 읽어도, 아홉 절을 모두 읽어도 서로 의존하지 않습니다. 모든 주장에 해당 법규를 명시했으므로 저희에게 묻지 않고 직접 확인하실 수 있습니다.</p>
+      <p class="secnote">열한 개 절이며 각각 독립적으로 완결됩니다. 한 절만 읽어도, 열한 절을 모두 읽어도 서로 의존하지 않습니다. 모든 주장에 해당 법규를 명시했으므로 저희에게 묻지 않고 직접 확인하실 수 있습니다.</p>
 
       <article class="block" id="EU-01" data-lane="all solar bess gateway">
         <div class="bhead"><span class="bid mono">EU-01</span><h3 class="btitle">NIS2, 고객사의 고객이 묻기 시작하는 이유</h3></div>
@@ -538,6 +539,28 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         <div class="bfoot"><button class="copy">본문 복사</button><span class="lanes">BESS · 태양광</span></div>
       </article>
 
+      <article class="block" id="EU-10" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-10</span><h3 class="btitle">암호 자산 목록: NIS2와 CRA 뒤에 있는 감사 항목</h3></div>
+        <p class="usewhen">전력회사, 보험사 또는 통지기관이 20년 사용 기간 동안 기기의 키를 어떻게 관리하는지 물을 때 읽으십시오.</p>
+        <div class="bbody">
+          <p>NIS2 제21조(2)(h)는 암호 기술 사용에 관한 정책과 절차를 요구합니다. CRA 부속서 I은 제품이 데이터의 기밀성과 무결성을 보호하고 지원 기간 내내 보안 업데이트를 받을 것을 요구합니다. 유럽 에너지 장비 분야에서 <b>규정 준수의 공백은 이제 정책이 아니라 암호 자산 목록에 있습니다</b>. 수명이 15년에서 25년인 자산이 여전히 RSA-2048과 TLS 1.2 기준으로 출하되고, 키는 플래시에 소프트웨어로 저장되며, 발전소 내부의 RS-485 / Modbus RTU 버스는 인증 없이 운영됩니다. Secure SunSpec Modbus는 이 버스를 향후 개정판으로 명시적으로 미뤘습니다.</p>
+          <p>규제기관과 보험사는 OEM이 실리콘부터 현장 업데이트까지 모든 서명 키를 설명할 수 있는지, 20년 수명의 하드웨어가 양자내성 암호 전환을 견딜 수 있는지 묻기 시작했습니다. <i>서류상의 증명으로는 이 감사에 답할 수 없습니다. 자산 단에서 하드웨어에 고정된 키 수명주기 관리만이 답할 수 있습니다.</i></p>
+          <p class="cite">NIS2 제21조(2)(h), 지침 (EU) 2022/2555 · <a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">eur-lex.europa.eu</a> · CRA 부속서 I, 규정 (EU) 2024/2847 · <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj">eur-lex.europa.eu</a> · NIST FIPS 203, 204, 205 · SunSpec 사이버보안 인증 2024 및 Secure SunSpec Modbus(2026년 10월)</p>
+        </div>
+        <div class="bfoot"><button class="copy">본문 복사</button><span class="lanes">태양광 · BESS · 게이트웨이</span></div>
+      </article>
+
+      <article class="block" id="EU-11" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-11</span><h3 class="btitle">대서양 건너편의 거울: 미국 FCC, 외국산 인버터를 대상 목록에 등재</h3></div>
+        <p class="usewhen">하드웨어를 유럽과 북미 시장에 모두 출하한다면 읽으십시오.</p>
+        <div class="bbody">
+          <p>유럽만 움직이는 것이 아닙니다. <span class="flag">2026년 7월 28일</span> 미국 연방통신위원회(FCC)는 외국에서 생산된 전력 인버터를 대상 목록(Covered List)에 추가했고, 2026년 8월 20일 그 범위를 원격 통신 구성요소를 갖춘 계통 연계형 인버터(UL 1741 유틸리티 연계형)로 좁혔습니다. 범위에 해당하는 새 모델은 미국 전쟁부 또는 국토안보부가 조건부 승인(Conditional Approval)을 부여하지 않는 한 FCC 장비 인증을 받을 수 없습니다. 신청자는 소유 구조, 부품표, 부품과 소프트웨어 및 펌웨어의 원산지, 그리고 미국 내 제조를 위한 기한부 계획을 제출해야 합니다. 신청 마감일은 2028년 1월 1일입니다.</p>
+          <p>유럽과 북미에 함께 출하하는 아시아의 태양광, BESS, 게이트웨이 제조사에게 <i>공장에서 서명된 기기 식별정보와 부품 원산지 기록은 EU의 증빙 요구에 쓰이고, 미국 심사가 요구하는 공급망 공개도 뒷받침합니다</i>.</p>
+          <p class="cite">FCC 공고 DA 26-786, 2026년 7월 28일 · <a href="https://docs.fcc.gov/public/attachments/DA-26-786A1.pdf">docs.fcc.gov</a> · FCC 공고 DA 26-870, 2026년 8월 20일 · <a href="https://docs.fcc.gov/public/attachments/DA-26-870A1.pdf">docs.fcc.gov</a> · SunSpec Alliance 백서: 외국산 인버터에 대한 FCC 조건부 승인, 2026년 7월 30일 · <a href="https://sunspec.org/white-papers/">sunspec.org</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">본문 복사</button><span class="lanes">태양광 · BESS · 게이트웨이</span></div>
+      </article>
+
       <div class="srcbar">
         <h3>1차 법령 원문, 한곳에</h3>
         <ul>
@@ -604,7 +627,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         <div class="bhead"><span class="bid mono">UNI-02</span><h3 class="btitle">반도체와 보안 구조</h3></div>
         <p class="usewhen">하드웨어 또는 보안 엔지니어를 위한 내용입니다.</p>
         <div class="bbody">
-          <p>UNITY는 Secure Vault High를 탑재한 Silicon Labs EFR32MG24B를 기반으로 하며, 하드웨어 신뢰 루트, 보안 키 저장, 보안 부팅을 제공합니다. 이것이 CRA 적합성 주장의 기반이며, NIS2 의무를 지는 통합업체가 공급업체에게서 확인해야 하는 보증입니다. Silicon Labs Series 2 제품군의 Secure Vault는 <b>PSA Certified 레벨 3</b> 인증을 받은 최초의 IoT 보안 솔루션이며, Riscure가 독립적인 침투 테스트를 수행했습니다. IEC 62443 정합성은 저희 통합 파트너를 통해 확보합니다.</p>
+          <p>UNITY는 Secure Vault High를 탑재한 Silicon Labs EFR32MG24B를 기반으로 하며, 하드웨어 신뢰 루트, 보안 키 저장, 보안 부팅을 제공합니다. 이것이 CRA 적합성 주장의 기반이며, NIS2 의무를 지는 통합업체가 공급업체에게서 확인해야 하는 보증입니다. Silicon Labs Series 2 제품군의 Secure Vault는 <b>PSA Certified 레벨 3</b> 인증을 받은 최초의 IoT 보안 솔루션이며, Riscure(현 Keysight Technologies 소속)가 독립적인 침투 테스트를 수행했습니다. IEC 62443 정합성은 저희 통합 파트너를 통해 확보합니다.</p>
           <p>현재는 옵션 보드 형태로 적용되며 메인 보드 통합 경로가 준비되어 있습니다. Sunified는 펌웨어 작성자이자 CRA상 그 자체로 제조사이며, 이는 저희가 담당하는 계층의 보고 및 취약점 처리 의무가 OEM이 아니라 저희에게 있다는 뜻입니다.</p>
         </div>
         <div class="bfoot"><button class="copy">본문 복사</button><span class="lanes">BESS · Gateway</span></div>
@@ -646,6 +669,21 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         </div>
         <div class="bfoot"><button class="copy">본문 복사</button><span class="lanes">전 분야 공통</span></div>
       </article>
+
+      <article class="block" id="UNI-06" data-lane="all bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-06</span><h3 class="btitle">두 단계의 실리콘: 지금은 대량 메시, 조달이 요구하는 곳에는 공통평가기준 보증</h3></div>
+        <p class="usewhen">독일 EnWG 제5c조(1), 벨기에 CyFun Essential 또는 국방 마이크로그리드 입찰이 공통평가기준(Common Criteria) AVA_VAN.4 이상을 요구할 때 읽으십시오.</p>
+        <div class="bbody">
+          <p>Wirepas Massive 메시 지원과 공통평가기준 인증을 함께 갖춘 상용 무선 SoC는 아직 없습니다(공통평가기준 포털에서 Silicon Labs와 Nordic의 Wirepas 지원 부품 가운데 인증 제품은 0개입니다). Sunified는 이 점을 감추지 않고 정면으로 다룹니다.</p>
+          <ul>
+            <li><b>대량 단계(현재 출하 중):</b> Secure Vault High를 탑재한 Silicon Labs EFR32MG24B(<b>PSA Certified 레벨 3</b>, AVA_VAN.3). 대량 생산되는 태양광 모듈, BESS 팩, 표준 상업용 게이트웨이를 위해 설계했습니다.</li>
+            <li><b>규제 대상 전력 및 국방 단계(2칩 구조):</b> EFR32MG24B 무선 칩에 공통평가기준 인증을 받은 별도 보안 요소(NXP EdgeLock SE05x, EAL6+ / AVA_VAN.5, 또는 양자내성 XMSS 펌웨어 업데이트를 지원하는 Infineon OPTIGA TPM SLB 9672, EAL4+ / AVA_VAN.4)를 결합해 EnWG 제5c조(1)와 핵심 기반시설 입찰에 대응합니다.</li>
+            <li><b>로드맵:</b> 공통평가기준 보증과 QPuF 키 파생을 목표로 하는 단일 다이 팹리스 UNITY 코어.</li>
+          </ul>
+          <p class="cite">공통평가기준 포털 인증 제품 목록 · PSA Certified 레벨 3(Silicon Labs Secure Vault, Series 2) · 독일 EnWG 제5c조(1)</p>
+        </div>
+        <div class="bfoot"><button class="copy">본문 복사</button><span class="lanes">BESS · 게이트웨이</span></div>
+      </article>
     </section>
 
     <section class="sec" id="sec-d">
@@ -676,7 +714,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
             <li><b>휴대폰, 게이트, 지게차로 판독.</b> 블루투스와 RFID를 함께 쓰므로 상자를 열지 않고도 기록을 읽을 수 있습니다.</li>
           </ul>
           <p>셀은 레이저로 새긴 Data Matrix를 셀 단의 식별자로 계속 씁니다. 셀 원가로는 셀마다 칩을 넣는 것이 현실적이지 않으므로, UNITY 칩은 팩 단에서 셀 목록에 서명합니다.</p>
-          <p>한계도 분명히 밝힙니다. UNITY는 플래셔가 만들어 낸 기록을 고정할 뿐입니다. 칩이 플래셔의 교정 상태를 증명하지는 않으므로, 플래셔마다 서명된 교정 기준 기록을 함께 둡니다.</p>
+          <p>한계도 분명히 밝힙니다. UNITY는 플래셔가 만들어 낸 기록을 고정할 뿐입니다. 칩이 플래셔의 교정 상태를 증명하지는 않으므로, 플래셔마다 서명된 교정 기준 기록을 함께 둡니다. 이 조합은 모듈 플래시 테스트 스테이션에 바로 설치하도록 설계했으며, 한 번의 공장 공정에서 기기 식별정보, 교정 서명된 플래시 기록, EU DPP 앵커를 함께 생성합니다.</p>
           <p class="cite">화성 후 셀 마킹 · <a href="https://www.pryormarking.com/?p=23690">pryormarking.com</a> · 배터리 여권과 탄소발자국, 규정 (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">eur-lex.europa.eu/eli/reg/2023/1542/oj</a></p>
         </div>
         <div class="bfoot"><button class="copy">본문 복사</button><span class="lanes">태양광 · BESS</span></div>
@@ -776,13 +814,13 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
     data-cal-title="30분 Zoom 예약"
     data-cal-note="LG의 전용 회의실에서 화상과 화면 공유로 진행합니다. 기술 검토용입니다. 반도체, 데이터 경로, 통합 방식, 보드 개정 일정.">
     <svg class="ic btn-ic"><use href="#i-video"></use></svg>LGV와 30분 Zoom 통화</button>
-  <p class="cta-alt">먼저 메일로 소통하시겠습니까? <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20enquiry">LG@sunified.com</a> · Calendly.com/lgv에서 예약합니다</p>
+  <p class="cta-alt">조달 증빙이 먼저 필요하십니까? <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20Supplier%20Assurance%20Pack">OEM 공급업체 보증 패키지 요청</a>(IEC 62443-4-2 경계 · PSA L3 / Keysight-Riscure 요약 · CRA 제14조 PSIRT) · 또는 <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20enquiry">LG@sunified.com</a>으로 메일을 보내 주십시오</p>
 </div></section>
 
 <footer><div class="wrap">
   Sunified Group B.V. · Joan Muyskenweg 22, 1096 CJ Amsterdam, Netherlands · 네덜란드 상공회의소 등록번호 KvK 82922713<br>
   <a href="https://sunified.com">sunified.com</a> · <a href="mailto:LG@sunified.com">LG@sunified.com</a> · +31 6 2844 6906<br>
-  규제 관련 내용은 2026년 10월 24일 기준으로 인용된 1차 법령과 대조해 확인했습니다. 집행위원회 위임법이나 옴니버스 개정 이후 재사용하기 전에는 다시 확인하십시오. 이 페이지의 내용은 법률 자문이 아닙니다.
+  규제 관련 내용은 2026년 11월 29일 기준으로 인용된 1차 법령과 대조해 확인했습니다. 집행위원회 위임법이나 옴니버스 개정 이후 재사용하기 전에는 다시 확인하십시오. 이 페이지의 내용은 법률 자문이 아닙니다.
 </div></footer>
 
 <script>

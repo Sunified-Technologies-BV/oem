@@ -20,6 +20,7 @@
 <link rel="alternate" hreflang="en" href="https://oem.sunified.ai/">
 <link rel="alternate" hreflang="zh-Hans" href="https://oem.sunified.ai/cn/">
 <link rel="alternate" hreflang="ko" href="https://oem.sunified.ai/kr/">
+<link rel="alternate" hreflang="de" href="https://oem.sunified.ai/de/">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -339,7 +340,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
 
 <header><div class="wrap hd">
   <a href="https://sunified.com" class="wm" aria-label="Sunified home, sunified.com"><img src="/sunified-wordmark.png" alt="Sunified" width="1290" height="155"></a>
-  <span class="hd-right"><span class="langsw"><a href="/" aria-current="true">EN</a><a href="/cn/">中文</a><a href="/kr/">한국어</a></span>
+  <span class="hd-right"><span class="langsw"><a href="/" aria-current="true">EN</a><a href="/cn/">中文</a><a href="/kr/">한국어</a><a href="/de/">Deutsch</a></span>
     <span class="tag mono">OEM Briefing · November 2026</span>
     <button class="cta-call" id="bookOpen" aria-expanded="false" aria-controls="bookPanel"
       data-cal="https://calendly.com/lgv/30-zoom-call?hide_gdpr_banner=1&background_color=003E52&text_color=FCF8EA&primary_color=FFAA00"
@@ -426,7 +427,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
 
     <section class="sec" id="sec-a">
       <div class="sechead"><span class="ltr mono">A</span><h2>The regulatory argument</h2></div>
-      <p class="secnote">Nine sections, each self-contained. Read one, read all nine, none depends on another. Every claim carries its instrument so you can verify it without asking us.</p>
+      <p class="secnote">Eleven sections, each self-contained. Read one, read all eleven, none depends on another. Every claim carries its instrument so you can verify it without asking us.</p>
 
       <article class="block" id="EU-01" data-lane="all solar bess gateway">
         <div class="bhead"><span class="bid mono">EU-01</span><h3 class="btitle">NIS2, or why your customer’s customer is asking</h3></div>
@@ -543,20 +544,20 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         <div class="bhead"><span class="bid mono">EU-10</span><h3 class="btitle">Cryptographic inventory, the audit line behind NIS2 and CRA</h3></div>
         <p class="usewhen">Read this when a utility, insurer or notified body asks how your devices handle keys over a twenty-year service life.</p>
         <div class="bbody">
-          <p>NIS2 Article 21(2)(h) requires a documented cryptography policy; CRA Annex I requires secure key storage and signed updates over the product&rsquo;s service life. Across European energy equipment, <b>the compliance gap is no longer policy&mdash;it is cryptographic inventory</b>: 15-to-25-year assets still ship on RSA-2048 and TLS 1.2 baselines, software-stored keys in flash, and unauthenticated RS-485 / Modbus RTU plant buses (which Secure SunSpec Modbus explicitly deferred to a future revision).</p>
-          <p>Regulators and insurers are already testing whether an OEM can account for every signing key from silicon to field update, and whether 20-year hardware can survive a post-quantum transition. <i>Paper attestation does not answer that audit; hardware-anchored key lifecycle management at the asset does.</i></p>
-          <p class="cite">NIS2 Art. 21(2)(h), Directive (EU) 2022/2555 · <a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">eur-lex.europa.eu</a> · NIST FIPS 203&ndash;205 · SunSpec Cybersecurity Certification Release 2024 &amp; Secure SunSpec Modbus (Oct 2026)</p>
+          <p>NIS2 Article 21(2)(h) requires policies and procedures on the use of cryptography. CRA Annex I requires a product to protect the confidentiality and integrity of its data and to receive security updates for the whole support period. Across European energy equipment, <b>the compliance gap is no longer policy, it is cryptographic inventory</b>: assets with 15 to 25 year lives still ship on RSA-2048 and TLS 1.2 baselines, with keys held in software in flash, and with unauthenticated RS-485 / Modbus RTU plant buses, which Secure SunSpec Modbus explicitly defers to a future revision.</p>
+          <p>Regulators and insurers are starting to ask whether an OEM can account for every signing key from silicon to field update, and whether 20-year hardware can survive a post-quantum transition. <i>Paper attestation does not answer that audit; hardware-anchored key lifecycle management at the asset does.</i></p>
+          <p class="cite">NIS2 Art. 21(2)(h), Directive (EU) 2022/2555 · <a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">eur-lex.europa.eu</a> · CRA Annex I, Regulation (EU) 2024/2847 · <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj">eur-lex.europa.eu</a> · NIST FIPS 203, 204 and 205 · SunSpec Cybersecurity Certification Release 2024 &amp; Secure SunSpec Modbus (Oct 2026)</p>
         </div>
         <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">Solar · BESS · Gateway</span></div>
       </article>
 
       <article class="block" id="EU-11" data-lane="all solar bess gateway">
-        <div class="bhead"><span class="bid mono">EU-11</span><h3 class="btitle">Transatlantic mirror: US FCC conditional approval for foreign-made inverters</h3></div>
+        <div class="bhead"><span class="bid mono">EU-11</span><h3 class="btitle">Transatlantic mirror: the US FCC Covered List for foreign-made inverters</h3></div>
         <p class="usewhen">Read this if your hardware ships into both European and North American markets.</p>
         <div class="bbody">
-          <p>Europe is not acting alone. In <span class="flag">August 2026</span>, the US Federal Communications Commission introduced conditional cybersecurity approvals for foreign-manufactured power inverters, requiring verifiable supply-chain and device-security evidence before full authorisation.</p>
-          <p>For Asian solar, BESS and gateway manufacturers shipping into both Europe and North America, <i>an independent European hardware witness on the board addresses both regulatory tracks in a single hardware revision</i>.</p>
-          <p class="cite">SunSpec Alliance White Paper: Cybersecurity &amp; FCC Conditional Approval for Foreign-Made Inverters (Aug 2026) · <a href="https://sunspec.org/white-papers/">sunspec.org</a></p>
+          <p>Europe is not acting alone. On <span class="flag">28 July 2026</span> the US Federal Communications Commission added foreign-produced power inverters to its Covered List, and on 20 August 2026 narrowed the entry to grid-tied (UL 1741 utility-interactive) inverters with a remote communication component. A new model in scope can no longer receive FCC equipment authorisation unless the Department of War or the Department of Homeland Security grants a Conditional Approval. Applicants disclose ownership, bill of materials, the country of origin of components, software and firmware, and a time-bound plan to manufacture in the United States. Applications close on 1 January 2028.</p>
+          <p>For Asian solar, BESS and gateway manufacturers shipping into both Europe and North America, <i>a signed device identity and component-origin record from the factory serves the EU evidence track and supports the supply-chain disclosure the US review asks for</i>.</p>
+          <p class="cite">FCC Public Notice DA 26-786, 28 July 2026 · <a href="https://docs.fcc.gov/public/attachments/DA-26-786A1.pdf">docs.fcc.gov</a> · FCC DA 26-870, 20 August 2026 · <a href="https://docs.fcc.gov/public/attachments/DA-26-870A1.pdf">docs.fcc.gov</a> · SunSpec Alliance white paper on FCC Conditional Approval of foreign-made inverters, 30 July 2026 · <a href="https://sunspec.org/white-papers/">sunspec.org</a></p>
         </div>
         <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">Solar · BESS · Gateway</span></div>
       </article>
@@ -715,7 +716,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
             <li><b>Read by phone, gate and forklift.</b> Bluetooth plus RFID, so the record is read through the box without opening it.</li>
           </ul>
           <p>Cells keep their laser-marked Data Matrix as the cell layer. A chip per cell is not realistic at cell cost; the UNITY chip signs the cell manifest at pack level.</p>
-          <p>One limit, stated plainly: UNITY fixes the record a flasher produced. The chip does not prove the flasher was calibrated, so we pair it with a signed calibration reference per flasher&mdash;designed to sit directly at the module flash-test station, minting device identity, calibration-signed flash record and EU DPP anchor in a single factory pass.</p>
+          <p>One limit, stated plainly: UNITY fixes the record a flasher produced. The chip does not prove the flasher was calibrated, so we pair it with a signed calibration reference per flasher. That pairing is designed to sit directly at the module flash-test station, minting device identity, a calibration-signed flash record and the EU DPP anchor in a single factory pass.</p>
           <p class="cite">Cell marking after formation · <a href="https://www.pryormarking.com/?p=23690">pryormarking.com</a> · Battery passport and carbon footprint, Reg. (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">eur-lex.europa.eu/eli/reg/2023/1542/oj</a></p>
         </div>
         <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">Solar · BESS</span></div>
