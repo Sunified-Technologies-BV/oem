@@ -340,7 +340,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
 <header><div class="wrap hd">
   <a href="https://sunified.com" class="wm" aria-label="Sunified home, sunified.com"><img src="/sunified-wordmark.png" alt="Sunified" width="1290" height="155"></a>
   <span class="hd-right"><span class="langsw"><a href="/" aria-current="true">EN</a><a href="/cn/">中文</a><a href="/kr/">한국어</a></span>
-    <span class="tag mono">OEM Briefing · October 2026</span>
+    <span class="tag mono">OEM Briefing · November 2026</span>
     <button class="cta-call" id="bookOpen" aria-expanded="false" aria-controls="bookPanel"
       data-cal="https://calendly.com/lgv/30-zoom-call?hide_gdpr_banner=1&background_color=003E52&text_color=FCF8EA&primary_color=FFAA00"
       data-cal-title="Book a 30-minute call"
@@ -539,6 +539,28 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">BESS · Solar</span></div>
       </article>
 
+      <article class="block" id="EU-10" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-10</span><h3 class="btitle">Cryptographic inventory, the audit line behind NIS2 and CRA</h3></div>
+        <p class="usewhen">Read this when a utility, insurer or notified body asks how your devices handle keys over a twenty-year service life.</p>
+        <div class="bbody">
+          <p>NIS2 Article 21(2)(h) requires a documented cryptography policy; CRA Annex I requires secure key storage and signed updates over the product&rsquo;s service life. Across European energy equipment, <b>the compliance gap is no longer policy&mdash;it is cryptographic inventory</b>: 15-to-25-year assets still ship on RSA-2048 and TLS 1.2 baselines, software-stored keys in flash, and unauthenticated RS-485 / Modbus RTU plant buses (which Secure SunSpec Modbus explicitly deferred to a future revision).</p>
+          <p>Regulators and insurers are already testing whether an OEM can account for every signing key from silicon to field update, and whether 20-year hardware can survive a post-quantum transition. <i>Paper attestation does not answer that audit; hardware-anchored key lifecycle management at the asset does.</i></p>
+          <p class="cite">NIS2 Art. 21(2)(h), Directive (EU) 2022/2555 · <a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj">eur-lex.europa.eu</a> · NIST FIPS 203&ndash;205 · SunSpec Cybersecurity Certification Release 2024 &amp; Secure SunSpec Modbus (Oct 2026)</p>
+        </div>
+        <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">Solar · BESS · Gateway</span></div>
+      </article>
+
+      <article class="block" id="EU-11" data-lane="all solar bess gateway">
+        <div class="bhead"><span class="bid mono">EU-11</span><h3 class="btitle">Transatlantic mirror: US FCC conditional approval for foreign-made inverters</h3></div>
+        <p class="usewhen">Read this if your hardware ships into both European and North American markets.</p>
+        <div class="bbody">
+          <p>Europe is not acting alone. In <span class="flag">August 2026</span>, the US Federal Communications Commission introduced conditional cybersecurity approvals for foreign-manufactured power inverters, requiring verifiable supply-chain and device-security evidence before full authorisation.</p>
+          <p>For Asian solar, BESS and gateway manufacturers shipping into both Europe and North America, <i>an independent European hardware witness on the board addresses both regulatory tracks in a single hardware revision</i>.</p>
+          <p class="cite">SunSpec Alliance White Paper: Cybersecurity &amp; FCC Conditional Approval for Foreign-Made Inverters (Aug 2026) · <a href="https://sunspec.org/white-papers/">sunspec.org</a></p>
+        </div>
+        <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">Solar · BESS · Gateway</span></div>
+      </article>
+
       <div class="srcbar">
         <h3>The primary sources, in one place</h3>
         <ul>
@@ -605,7 +627,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         <div class="bhead"><span class="bid mono">UNI-02</span><h3 class="btitle">Silicon and security posture</h3></div>
         <p class="usewhen">For the hardware or security engineer.</p>
         <div class="bbody">
-          <p>UNITY is built on a Silicon Labs EFR32MG24B with Secure Vault High, providing a hardware root of trust, secure key storage and secure boot. That is the foundation a CRA conformity claim rests on, and the assurance a NIS2 obligated integrator needs to see in a supplier. Silicon Labs Secure Vault on the Series 2 family holds <b>PSA Certified Level 3</b>, the first IoT security solution to reach it, with independent penetration testing by Riscure. IEC 62443 alignment runs through our integration partner.</p>
+          <p>UNITY is built on a Silicon Labs EFR32MG24B with Secure Vault High, providing a hardware root of trust, secure key storage and secure boot. That is the foundation a CRA conformity claim rests on, and the assurance a NIS2 obligated integrator needs to see in a supplier. Silicon Labs Secure Vault on the Series 2 family holds <b>PSA Certified Level 3</b>, the first IoT security solution to reach it, with independent penetration testing by Riscure (now part of Keysight Technologies). IEC 62443 alignment runs through our integration partner.</p>
           <p>Deployed as an option board today, with a path to main board integration. Sunified is the firmware author and, under the CRA, a manufacturer in its own right, which means the reporting and vulnerability handling obligations sit with us for our part of the stack rather than with the OEM.</p>
         </div>
         <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">BESS · Gateway</span></div>
@@ -647,6 +669,22 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
         </div>
         <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">All lanes</span></div>
       </article>
+
+      <article class="block" id="UNI-06" data-lane="all bess gateway">
+        <div class="bhead"><span class="bid mono">UNI-06</span><h3 class="btitle">Two silicon tiers: volume mesh today, Common Criteria assurance where procurement requires it</h3></div>
+        <p class="usewhen">Read this when a German EnWG &sect; 5c(1), Belgian CyFun Essential or defence microgrid tender asks for Common Criteria AVA_VAN.4+.</p>
+        <div class="bbody">
+          <p>No single commercially available radio SoC holds both Wirepas Massive mesh support and a Common Criteria certificate (zero certified Wirepas parts appear on the Common Criteria Portal across Silicon Labs and Nordic). Sunified addresses this directly rather than obscuring it:</p>
+          <ul>
+            <li><b>Volume tier (shipping today):</b> Silicon Labs EFR32MG24B with Secure Vault High (<b>PSA Certified Level 3</b>, AVA_VAN.3), engineered for high-volume PV modules, BESS packs and standard commercial gateways.</li>
+            <li><b>Regulated utility &amp; defence tier (two-chip architecture):</b> Pairs the EFR32MG24B radio with a discrete Common Criteria-certified secure element (NXP EdgeLock SE05x at EAL6+ / AVA_VAN.5, or Infineon OPTIGA TPM SLB 9672 at EAL4+ / AVA_VAN.4 with post-quantum XMSS firmware updates) for EnWG &sect; 5c(1) and critical-infrastructure tenders.</li>
+            <li><b>Roadmap:</b> A single-die fabless UNITY core targeting Common Criteria assurance and QPuF key derivation.</li>
+          </ul>
+          <p class="cite">Common Criteria Portal certified product register · PSA Certified Level 3 (Silicon Labs Secure Vault, Series 2) · German EnWG &sect; 5c(1)</p>
+        </div>
+        <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">BESS · Gateway</span></div>
+      </article>
+
     </section>
 
     <section class="sec" id="sec-d">
@@ -677,7 +715,7 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
             <li><b>Read by phone, gate and forklift.</b> Bluetooth plus RFID, so the record is read through the box without opening it.</li>
           </ul>
           <p>Cells keep their laser-marked Data Matrix as the cell layer. A chip per cell is not realistic at cell cost; the UNITY chip signs the cell manifest at pack level.</p>
-          <p>One limit, stated plainly: UNITY fixes the record a flasher produced. The chip does not prove the flasher was calibrated, so we pair it with a signed calibration reference per flasher.</p>
+          <p>One limit, stated plainly: UNITY fixes the record a flasher produced. The chip does not prove the flasher was calibrated, so we pair it with a signed calibration reference per flasher&mdash;designed to sit directly at the module flash-test station, minting device identity, calibration-signed flash record and EU DPP anchor in a single factory pass.</p>
           <p class="cite">Cell marking after formation · <a href="https://www.pryormarking.com/?p=23690">pryormarking.com</a> · Battery passport and carbon footprint, Reg. (EU) 2023/1542 · <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj">eur-lex.europa.eu/eli/reg/2023/1542/oj</a></p>
         </div>
         <div class="bfoot"><button class="copy">Copy text</button><span class="lanes">Solar · BESS</span></div>
@@ -777,13 +815,13 @@ header .langsw a[aria-current="true"]{background:var(--sun-orange);color:var(--s
     data-cal-title="Book a 30-minute Zoom"
     data-cal-note="Video and screen sharing, in LG&rsquo;s private room. For the technical walk-through: silicon, data path, integration and the board revision window.">
     <svg class="ic btn-ic"><use href="#i-video"></use></svg>30-minute call with LGV</button>
-  <p class="cta-alt">Prefer to write first? <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20enquiry">LG@sunified.com</a> &middot; or book at Calendly.com/lgv</p>
+  <p class="cta-alt">Need procurement evidence first? <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20Supplier%20Assurance%20Pack">Request OEM Supplier Assurance Pack</a> (IEC 62443-4-2 boundary &middot; PSA L3 / Keysight-Riscure summary &middot; CRA Art. 14 PSIRT) &middot; or write to <a href="mailto:LG@sunified.com?subject=UNITY%20OEM%20enquiry">LG@sunified.com</a></p>
 </div></section>
 
 <footer><div class="wrap">
   Sunified Group B.V. · Joan Muyskenweg 22, 1096 CJ Amsterdam, Netherlands · KvK 82922713<br>
   <a href="https://sunified.com">sunified.com</a> · <a href="mailto:LG@sunified.com">LG@sunified.com</a> · +31 6 2844 6906<br>
-  Regulatory positions verified 24 October 2026 against the cited primary sources. Re-check before reuse after a Commission delegated act or an omnibus amendment. Nothing here is legal advice.
+  Regulatory positions verified 29 November 2026 against the cited primary sources. Re-check before reuse after a Commission delegated act or an omnibus amendment. Nothing here is legal advice.
 </div></footer>
 
 <script>
